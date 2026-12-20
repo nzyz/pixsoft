@@ -17,7 +17,7 @@ from .symbols import load_symbol
 from .xmlout import ICONBACK, appfilter_xml, drawable_xml
 
 RES = Path("android/app/src/main/res")
-MANIFEST = Path("build/generated.txt")
+MANIFEST = Path("icons/generated.txt")  # tracked in git, so stale icons are found on any clone
 SHEET = Path("build/contact-sheet.html")
 ICONBACK_COLOR = (225, 8)
 LOGO = "pixsoft_logo"
@@ -110,5 +110,6 @@ def build(root: Path) -> BuildReport:
         report.removed.append(stale)
     manifest.parent.mkdir(parents=True, exist_ok=True)
     manifest.write_text("\n".join(sorted(written)) + "\n")
+    (root / SHEET).parent.mkdir(parents=True, exist_ok=True)
     (root / SHEET).write_text(contact_sheet_html(entries, res / "drawable-nodpi", (root / SHEET).parent))
     return report

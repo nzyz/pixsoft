@@ -24,6 +24,8 @@ android/app/build/outputs/apk/release/android-1-release.apk
 
 Every icon is drawn from one style definition (`generator/style.py`). Change a number there, rebuild, and the whole pack updates.
 
+`icons/generated.txt` records which files the generator wrote, so it can remove icons for apps you delete from the catalog. Commit it along with the icons.
+
 ## Setup (once)
 
 1. Python 3.13:

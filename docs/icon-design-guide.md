@@ -105,13 +105,15 @@ All four apps below open and export SVG. Pick one.
 6. When done, delete layers **0 Preview background** and **1 Guides**.
 7. **File → Save As… → Plain SVG**, named `<drawable>.svg` (for example `youtube.svg`), into `icons/symbols/`.
 8. **Do not** use **Path → Stroke to Path**. The generator needs real strokes.
+9. If the build says a **transform resizes the symbol**, you scaled a group. Select all and **Object → Ungroup** (**Ctrl+Shift+G**), then reset the stroke width to 2 and save again.
 
 ### 3b. Figma (Route A or B)
 1. Drag the template SVG onto the canvas. Figma imports it as a frame, with each layer as a group.
 2. **Route A:** use the symbol template. Its frame is 24 × 24, so set strokes to **2**, **Round** cap and **Round** join in the stroke settings. Then:
-   - Select the symbol layer → right-click → **Copy/Paste as → Copy as SVG**.
+   - Delete the **0 Preview background** and **1 Guides** layers.
+   - Select the **frame** (not the layer, so the file keeps the 24 × 24 size) → right-click → **Copy/Paste as → Copy as SVG**.
    - Paste into a text editor.
-   - Save as `<drawable>.svg`.
+   - Save as `<drawable>.svg`. Figma's frame clipping is removed automatically.
 3. **Route B:** use the icon template. Its frame is 100 × 100.
    - Edit the background gradient stops with the app's top and bottom colors (section 6).
    - Draw the symbol at **4.5** stroke inside the symbol box. Alternatively, draw at 24 px with a 2 stroke and enlarge it with the **Scale tool (K)** to 225%. The Scale tool scales strokes too.
@@ -237,6 +239,7 @@ The table below gives everything needed to build each of the 45 starter icons. H
 - [ ] Next to its neighbors, it looks the same visual size and weight.
 - [ ] Brand apps are recognizable, but redrawn from scratch: no traced or imported logo.
 - [ ] File name = drawable name and follows the naming rules.
+- [ ] No hidden layers, guide shapes or resized groups left in the file. The build rejects scaled or skewed transforms and anything outside the 24 × 24 grid, and ignores hidden layers, opacity and CSS.
 
 ---
 

@@ -120,3 +120,21 @@ def test_contact_sheet_lists_labels(tmp_path):
     html = (tmp_path / "build/contact-sheet.html").read_text()
     assert "Ring App" in html and "Handmade App" in html
     assert "ring.png" in html and "#2a2d3a" in html and "#eceef3" in html
+
+
+def test_stale_removed_even_without_build_dir(tmp_path):
+    """The record of generated files must survive a fresh clone, where git-ignored build/ is absent."""
+    import shutil
+    root = make_project(tmp_path)
+    build(root)
+    shutil.rmtree(root / "build")
+    (root / "icons/icons.toml").write_text(CATALOG.split("[[icon]]")[0] + "[[icon]]" + CATALOG.split("[[icon]]")[2])
+    report = build(root)
+    assert not (root / RES / "drawable-nodpi/ring.png").exists()
+    assert str(RES / "drawable-nodpi/ring.png") in report.removed
+
+
+def test_generated_list_is_not_in_ignored_build_dir(tmp_path):
+    root = make_project(tmp_path)
+    build(root)
+    assert (root / "icons/generated.txt").is_file()
