@@ -1,0 +1,1271 @@
+# Pixsoft icon catalog. One [[icon]] table per drawable; see docs/icon-design-guide.md section 4.
+# Component names were taken from the appfilter.xml files of two maintained open-source icon packs
+# (Arcticons and Lawnicons, fetched 2026-12-20). Generic ':NAME' entries are launcher-wide fallbacks.
+
+[[icon]]
+drawable = "phone"
+label = "Phone"
+category = "System"
+hue = 142
+sat = 70
+components = [
+  ":PHONE",
+  "ComponentInfo{com.google.android.dialer/com.android.contacts.common.dialog.CallSubjectDialog}",
+  "ComponentInfo{com.google.android.dialer/com.android.dialer.CallDetailActivity}",
+  "ComponentInfo{com.google.android.dialer/com.android.dialer.DialtactsActivity}",
+  "ComponentInfo{com.google.android.dialer/com.android.dialer.RecentCallsListActivity}",
+  "ComponentInfo{com.google.android.dialer/com.android.dialer.activities.CallLogActivity}",
+  "ComponentInfo{com.google.android.dialer/com.android.dialer.app.CallDetailActivity}",
+  "ComponentInfo{com.google.android.dialer/com.android.dialer.app.DialtactsActivity}",
+  "ComponentInfo{com.google.android.dialer/com.android.dialer.main.impl.MainActivity}",
+  "ComponentInfo{com.google.android.dialer/com.google.android.apps.dialer.calllog.GoogleCallDetailActivity}",
+  "ComponentInfo{com.google.android.dialer/com.google.android.apps.dialer.extensions.GoogleDialtactsActivity}",
+  "ComponentInfo{com.google.android.dialer/com.google.android.dialer.DialtactsActivity}",
+  "ComponentInfo{com.google.android.dialer/com.google.android.dialer.RecentCallsListActivity}",
+  "ComponentInfo{com.google.android.dialer/com.google.android.dialer.activities.CallLogActivity}",
+  "ComponentInfo{com.google.android.dialer/com.google.android.dialer.calllog.GoogleCallDetailActiviy}",
+  "ComponentInfo{com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity}",
+  "ComponentInfo{com.google.android.dialer/com.google.android.libraries.social.licenses.LicenseMenuActivity}",
+  "ComponentInfo{com.google.android.dialer/com.google.android.wearable.googledialer.homescreen.impl.ui.HomeScreenActivity}",
+]
+
+[[icon]]
+drawable = "messages"
+label = "Messages"
+category = "System"
+hue = 212
+sat = 95
+components = [
+  ":SMS",
+  "ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.dittosatellite.impl.DittoWebActivity}",
+  "ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.main.MainActivity}",
+  "ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity}",
+  "ComponentInfo{com.google.android.apps.messaging/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.google.android.apps.messaging/com.kyant.vanilla.MainActivity}",
+]
+
+[[icon]]
+drawable = "contacts"
+label = "Contacts"
+category = "System"
+hue = 28
+sat = 80
+components = [
+  ":CONTACTS",
+  "ComponentInfo{com.google.android.contacts/com.android.contacts.activities.PeopleActivity}",
+  "ComponentInfo{com.google.android.contacts/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.google.android.contacts/com.google.android.youtube.app.honeycomb.Shell}",
+]
+
+[[icon]]
+drawable = "camera"
+label = "Camera"
+category = "System"
+hue = 230
+sat = 10
+components = [
+  ":CAMERA",
+  "ComponentInfo{com.google.android.GoogleCamera/com.android.camera.CameraActivity}",
+  "ComponentInfo{com.google.android.GoogleCamera/com.android.camera.CameraAcvtivity}",
+  "ComponentInfo{com.google.android.GoogleCamera/com.android.camera.CameraLauncher}",
+  "ComponentInfo{com.google.android.GoogleCamera/com.android.camera.SecureCameraActivity}",
+  "ComponentInfo{com.google.android.GoogleCamera/com.android.camera.VideoCamera}",
+]
+
+[[icon]]
+drawable = "calendar"
+label = "Calendar"
+category = "System"
+hue = 4
+sat = 85
+components = [
+  ":CALENDAR",
+  "ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}",
+  "ComponentInfo{com.google.android.calendar/com.android.calendar.HtcCalendarProvider}",
+  "ComponentInfo{com.google.android.calendar/com.android.calendar.LaunchActivity}",
+  "ComponentInfo{com.google.android.calendar/com.google.android.archive.ReactivateActivity}",
+]
+
+[[icon]]
+drawable = "clock"
+label = "Clock"
+category = "System"
+hue = 250
+sat = 12
+components = [
+  ":CLOCK",
+  "ComponentInfo{com.google.android.deskclock/com.android.deskclock.DeskClock}",
+]
+
+[[icon]]
+drawable = "calculator"
+label = "Calculator"
+category = "System"
+hue = 30
+sat = 14
+components = [
+  ":CALCULATOR",
+  "ComponentInfo{com.google.android.calculator/com.android.calculator2.Calculator}",
+  "ComponentInfo{com.google.android.calculator/com.androlua.Welcome}",
+]
+
+[[icon]]
+drawable = "settings"
+label = "Settings"
+category = "System"
+hue = 225
+sat = 8
+components = [
+  "ComponentInfo{com.android.settings/.HWSettings}",
+  "ComponentInfo{com.android.settings/.MainSettings}",
+  "ComponentInfo{com.android.settings/.Settings}",
+  "ComponentInfo{com.android.settings/.framework.activity.HtcSettings}",
+  "ComponentInfo{com.android.settings/com.android.internal.app.ResolverActivity}",
+  "ComponentInfo{com.android.settings/com.android.kc_settings.LauncherActivity}",
+  "ComponentInfo{com.android.settings/com.android.kc_settings.common.LauncherActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.ApplicationSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.DisplaySettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.FaceUnlockSettingActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.FakeFingerSettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.FireFlyMobile}",
+  "ComponentInfo{com.android.settings/com.android.settings.GnSettingsTabActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.GridSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.HWSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.HotspotSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.KeypadActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.KstFaceLockActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.LavaOtaActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.LewaSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.MacSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.MainActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.MainEntry}",
+  "ComponentInfo{com.android.settings/com.android.settings.MainSettingActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.MainSettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.MainSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.MiniromTebEktipiti}",
+  "ComponentInfo{com.android.settings/com.android.settings.MiuiPasswordGuardActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.MiuiSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.MlehoySettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.MySettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.OntimSettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.OppoSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.OriginSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$AudioProfileSettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$EdgeSettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$FingerprintOperationActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$GLFingerPrintManagerActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$HotspotActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$HtcAboutPhoneHelpActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$SecuritySettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$SprdManageApplicationsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$SprdManageTasksActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$SprdTetherSettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$SuperSnapSettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$TetherSettingsActivity2}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$TetherSettingsActivityMPCS}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$TetherSettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$TetherWifiSettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$WifiApSettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$WifiDisplaySettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$WifiP2pSettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$WifiSettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings$ZteTmoTetheringActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.SettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.SettingsEMUI}",
+  "ComponentInfo{com.android.settings/com.android.settings.SettingsMain}",
+  "ComponentInfo{com.android.settings/com.android.settings.SettingsMatricStyle}",
+  "ComponentInfo{com.android.settings/com.android.settings.SettingsTabActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.SettingsTabStyle}",
+  "ComponentInfo{com.android.settings/com.android.settings.SettingsTab}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings_Root}",
+  "ComponentInfo{com.android.settings/com.android.settings.Settings}",
+  "ComponentInfo{com.android.settings/com.android.settings.SimCardManagement}",
+  "ComponentInfo{com.android.settings/com.android.settings.SugarKeyStart}",
+  "ComponentInfo{com.android.settings/com.android.settings.SystemActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.TabSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.TabbedSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.TetherSettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.TetherSettingsLenovo}",
+  "ComponentInfo{com.android.settings/com.android.settings.TetherSettingsShortCutLauncherSupport}",
+  "ComponentInfo{com.android.settings/com.android.settings.TetherSettingsShortCutMPCS}",
+  "ComponentInfo{com.android.settings/com.android.settings.TetherSettingsWifi}",
+  "ComponentInfo{com.android.settings/com.android.settings.TetherSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.UsageManager}",
+  "ComponentInfo{com.android.settings/com.android.settings.biometrics.fingerprint.FingerprintSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.bluetooth.BluetoothSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.dual.DualManagerAppActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.fakefinger.FakeFingerprintLauncher}",
+  "ComponentInfo{com.android.settings/com.android.settings.fingerprint.FingerprintSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.fingerprint.YLFingerprintMainActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.fpmanager.FpSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.framework.activity.HtcSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.jrdTethering.JrdTetherSettings}",
+  "ComponentInfo{com.android.settings/com.android.settings.mokee.helper.activities.MoKeeForum}",
+  "ComponentInfo{com.android.settings/com.android.settings.mokee.helper.activities.TipsHelp}",
+  "ComponentInfo{com.android.settings/com.android.settings.power.PowerManagementActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.powersave.MainActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.simplesettings.SimpleSettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.sudamod.LocationLookup}",
+  "ComponentInfo{com.android.settings/com.android.settings.system.SystemUpdateActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.usagemanager.UsageManagerActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.wfd.WifiDisplayEnableActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.wfd.WifiDisplaySettingsActivity}",
+  "ComponentInfo{com.android.settings/com.android.settings.wifi.hotspot.TetherWifiSettings}",
+  "ComponentInfo{com.android.settings/com.magcomm.powersave.SurperPowerLauncher}",
+  "ComponentInfo{com.android.settings/com.meizu.settings.ContainerActivity}",
+  "ComponentInfo{com.android.settings/com.miui.securitycenter.Main}",
+  "ComponentInfo{com.android.settings/com.oppo.settings.SettingsActivity}",
+  "ComponentInfo{com.android.settings/com.transsion.faq.activity.MainActivity}",
+  "ComponentInfo{com.android.settings/com_android_settings_applicationsettings}",
+]
+
+[[icon]]
+drawable = "files"
+label = "Files"
+category = "System"
+hue = 210
+sat = 60
+components = [
+  "ComponentInfo{com.google.android.apps.nbu.files/.home.HomeActivity}",
+  "ComponentInfo{com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity}",
+  "ComponentInfo{com.google.android.documentsui/com.android.documentsui.LauncherActivity}",
+  "ComponentInfo{com.google.android.documentsui/com.android.documentsui.files.FilesActivity}",
+]
+
+[[icon]]
+drawable = "weather"
+label = "Weather"
+category = "System"
+hue = 200
+sat = 90
+components = [
+  "ComponentInfo{com.google.android.apps.weather/com.google.android.apps.weather.home.HomeActivity}",
+]
+
+[[icon]]
+drawable = "recorder"
+label = "Recorder"
+category = "System"
+hue = 355
+sat = 75
+components = [
+  "ComponentInfo{com.google.android.apps.recorder/com.google.android.apps.recorder.ui.recordings.LauncherActivity}",
+  "ComponentInfo{com.google.android.apps.recorder/com.google.android.apps.recorder.ui.recordings.MainActivity}",
+]
+
+[[icon]]
+drawable = "chrome"
+label = "Chrome"
+category = "Google"
+hue = 210
+sat = 80
+components = [
+  ":BROWSER",
+  "ComponentInfo{com.android.chrome/com.android.chrome.Main}",
+  "ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}",
+]
+
+[[icon]]
+drawable = "gmail"
+label = "Gmail"
+category = "Google"
+hue = 4
+sat = 80
+components = [
+  ":EMAIL",
+  "ComponentInfo{com.google.android.gm/com.google.android.gm.AutoSendActivity}",
+  "ComponentInfo{com.google.android.gm/com.google.android.gm.ComposeActivityGmail}",
+  "ComponentInfo{com.google.android.gm/com.google.android.gm.ConversationListActivityGmail}",
+  "ComponentInfo{com.google.android.gm/com.google.android.gm.ConversationListActivityGoogleMail}",
+  "ComponentInfo{com.google.android.gm/com.google.android.gm.GmailActivity}",
+  "ComponentInfo{com.google.android.gm/com.google.android.gm.MailboxSelectionActivityGoogleMail}",
+  "ComponentInfo{com.google.android.gm/com.google.android.gm.MailboxSelectionActivitygoogle_mail}",
+  "ComponentInfo{com.google.android.gm/com.google.android.gm.MailboxSelectionActivity}",
+  "ComponentInfo{com.google.android.gm/com.google.android.gm.Preference.GmailPreferenceActivity}",
+  "ComponentInfo{com.google.android.gm/com.google.android.gm.ui.MailActivityGmailSafeMode}",
+]
+
+[[icon]]
+drawable = "maps"
+label = "Maps"
+category = "Google"
+hue = 168
+sat = 70
+components = [
+  "ComponentInfo{com.google.android.apps.maps/com.android.internal.app.ResolverActivity}",
+  "ComponentInfo{com.google.android.apps.maps/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.google.android.apps.maps/com.google.android.maps.LatitudeActivity}",
+  "ComponentInfo{com.google.android.apps.maps/com.google.android.maps.MapsActivity}",
+  "ComponentInfo{com.google.android.apps.maps/com.google.android.maps.PlacesActivity}",
+  "ComponentInfo{com.google.android.apps.maps/com.google.android.maps.TrafficHubActivity}",
+  "ComponentInfo{com.google.android.apps.maps/com.google.android.maps.driveabout.app.DestinationActivity}",
+  "ComponentInfo{com.google.android.apps.maps/com.google.android.maps.driveabout.app.NavigationActivity}",
+  "ComponentInfo{com.google.android.apps.maps/com.google.android.maps.driveabout.app.SearchActivity}",
+  "ComponentInfo{com.google.android.apps.maps/com.google.android.maps.driveabout.app.SettingsActivity}",
+]
+
+[[icon]]
+drawable = "play_store"
+label = "Play Store"
+category = "Google"
+hue = 150
+sat = 70
+components = [
+  "ComponentInfo{com.android.vending/com.android.vending.AssetBrowserActivity}",
+  "ComponentInfo{com.android.vending/com.google.android.finsky.activities.PlayLauncherActivity}",
+  "ComponentInfo{com.android.vending/com.google.android.finsky.tvmainactivity.TvMainActivity}",
+  "ComponentInfo{com.android.vending/com.squareup.leakcanary.internal.DisplayLeakActivity}",
+  "ComponentInfo{com.android.vending/org.lighthouseex.MainActivity}",
+  "ComponentInfo{com.android.vending/org.microg.vending.ui.MainActivity}",
+]
+
+[[icon]]
+drawable = "photos"
+label = "Photos"
+category = "Google"
+hue = 32
+sat = 95
+components = [
+  ":GALLERY",
+  "ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity}",
+  "ComponentInfo{com.google.android.apps.photos/com.google.android.archive.ReactivateActivity}",
+]
+
+[[icon]]
+drawable = "youtube"
+label = "YouTube"
+category = "Google"
+hue = 2
+sat = 90
+components = [
+  "ComponentInfo{com.google.android.youtube/.app.honeycomb.Shell$HomeActivity}",
+  "ComponentInfo{com.google.android.youtube/app.morphe.android.youtube.morphe_black_1}",
+  "ComponentInfo{com.google.android.youtube/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.google.android.youtube/com.google.android.youtube.HomeActivity}",
+  "ComponentInfo{com.google.android.youtube/com.google.android.youtube.HomePage}",
+  "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.froyo.phone.HomeActivity}",
+  "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity}",
+  "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$Icon1Activity}",
+  "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$Icon2Activity}",
+  "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$Icon3Activity}",
+  "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$Icon4Activity}",
+  "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$Icon5Activity}",
+  "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$Icon6Activity}",
+  "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$Icon7Activity}",
+  "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$Icon8Activity}",
+  "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell}",
+  "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.tablet.HomeActivity}",
+  "ComponentInfo{com.google.android.youtube/net.ogmods.youtube.OGDownloadManager1}",
+]
+
+[[icon]]
+drawable = "youtube_music"
+label = "YouTube Music"
+category = "Google"
+hue = 348
+sat = 85
+components = [
+  "ComponentInfo{com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity}",
+  "ComponentInfo{com.google.android.apps.youtube.music/com.google.android.archive.ReactivateActivity}",
+]
+
+[[icon]]
+drawable = "google"
+label = "Google"
+category = "Google"
+hue = 220
+sat = 80
+components = [
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.settingsui.VoiceSearchPreferences}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.staticplugins.opa.EnterOpaActivityFromLauncher}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.velour.DynamicActivityTrampoline}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.assistant.surfaces.settings.deeplink.AliasAssistantSettingsGatewayActivity}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.assistant.surfaces.voice.robin.launcher.RobinEntryPointActivity}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.settingsui.SettingsActivity}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.soundsearch.shortcut.AddShortcutActivity}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.soundsearch.shortcut.AliasAddShortcutActivity}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.weather.entrypoints.appicon.WeatherAppIconActivity}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.GoogleSearch}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.MainActivity}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.MainInfoGatewayInternal}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.VoiceSearchActivity}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.VoiceSearchPreferences}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.handsfree.HandsFreeLauncherActivity}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.search.clientui.SearchServiceClientActivity}",
+  "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.voicesearch.greco3.languagepack.InstallActivity}",
+]
+
+[[icon]]
+drawable = "gemini"
+label = "Gemini"
+category = "Google"
+hue = 260
+sat = 70
+components = [
+  "ComponentInfo{com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity}",
+]
+
+[[icon]]
+drawable = "drive"
+label = "Drive"
+category = "Google"
+hue = 45
+sat = 90
+components = [
+  "ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.HomeScreenActivity}",
+  "ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.MainProxyActivity}",
+  "ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainProxyActivity}",
+  "ComponentInfo{com.google.android.apps.docs/com.google.android.archive.ReactivateActivity}",
+]
+
+[[icon]]
+drawable = "keep"
+label = "Keep Notes"
+category = "Google"
+hue = 46
+sat = 100
+components = [
+  "ComponentInfo{com.google.android.keep/com.google.android.keep.activities.AnimatingListDetailsEditActivity}",
+  "ComponentInfo{com.google.android.keep/com.google.android.keep.activities.BrowseActivity}",
+  "ComponentInfo{com.google.android.keep/com.google.android.keep.activities.Br}",
+  "ComponentInfo{com.google.android.keep/com.google.android.keep.activities.IntentResolverActivity}",
+  "ComponentInfo{com.google.android.keep/com.google.android.keep.activities.IntentResolverWithMimeTypeActivity}",
+  "ComponentInfo{com.google.android.keep/com.google.android.keep.activities.ListDetailsActivity}",
+  "ComponentInfo{com.google.android.keep/com.google.android.keep.activities.NoteToSelfActivity}",
+  "ComponentInfo{com.google.android.keep/com.google.android.keep.homescreenwidget.WidgetIntentResolverActivity}",
+]
+
+[[icon]]
+drawable = "whatsapp"
+label = "WhatsApp"
+category = "Social"
+hue = 150
+sat = 65
+components = [
+  "ComponentInfo{com.whatsapp/com.whatsapp.0}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.10}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.11}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.12}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.13}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.14}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.15}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.16}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.17}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.18}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.19}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.1}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.21}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.22}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.23}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.24}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.25}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.26}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.27}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.28}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.29}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.2}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.30}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.31}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.32}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.33}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.34}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.36}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.37}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.38}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.39}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.3}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.42}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.43}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.44}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.45}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.46}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.47}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.48}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.49}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.4}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.50}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.51}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.52}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.53}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.54}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.55}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.57}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.58}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.59}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.5}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.60}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.61}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.62}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.63}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.64}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.65}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.66}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.67}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.68}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.69}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.6}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.70}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.71}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.72}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.73}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.74}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.75}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.76}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.77}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.7}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.8}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.9}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.AppIcon01}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.AppIcon02}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.AppIcon03}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.AppIcon04}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.AppIcon05}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.AppIcon06}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.AppIcon07}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.AppIcon08}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.AppIcon09}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.AppIcon10}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.AppIcon11}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.AppIcon13}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.AppIcon14}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.HomeActivity}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Icon0}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Icon43}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main0}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main10}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main11}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main12}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main13}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main14}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main15}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main16}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main17}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main1}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main21}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main24}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main26}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main2}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main30}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main31}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main37}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main38}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main3}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main4}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main5}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main6}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main7}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main8}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main9}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.Main}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.iconfive}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.iconfour}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.iconone}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.iconthree}",
+  "ComponentInfo{com.whatsapp/com.whatsapp.icontwo}",
+]
+
+[[icon]]
+drawable = "telegram"
+label = "Telegram"
+category = "Social"
+hue = 200
+sat = 80
+components = [
+  "ComponentInfo{org.telegram.messenger/com.exteragram.messenger.AmethystIcon}",
+  "ComponentInfo{org.telegram.messenger/com.exteragram.messenger.AyuGramDiscord}",
+  "ComponentInfo{org.telegram.messenger/com.exteragram.messenger.AyuGramNothing}",
+  "ComponentInfo{org.telegram.messenger/com.exteragram.messenger.AyuGramSpotify}",
+  "ComponentInfo{org.telegram.messenger/com.exteragram.messenger.AyuGramYaPlus}",
+  "ComponentInfo{org.telegram.messenger/com.exteragram.messenger.AyuTyan}",
+  "ComponentInfo{org.telegram.messenger/com.exteragram.messenger.DefaultIcon}",
+  "ComponentInfo{org.telegram.messenger/com.exteragram.messenger.ExteraIcon}",
+  "ComponentInfo{org.telegram.messenger/com.exteragram.messenger.GoogleIcon}",
+  "ComponentInfo{org.telegram.messenger/com.exteragram.messenger.MonetIconExtera}",
+  "ComponentInfo{org.telegram.messenger/com.exteragram.messenger.MonetIcon}",
+  "ComponentInfo{org.telegram.messenger/com.exteragram.messenger.NeoIcon}",
+  "ComponentInfo{org.telegram.messenger/com.exteragram.messenger.OrbitIcon}",
+  "ComponentInfo{org.telegram.messenger/com.exteragram.messenger.SapphireIcon}",
+  "ComponentInfo{org.telegram.messenger/com.exteragram.messenger.SusIcon}",
+  "ComponentInfo{org.telegram.messenger/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{org.telegram.messenger/com.min.n.MainActivity}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.AquaIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.ClassicIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.CloudIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.ColoredIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.DarkBlueIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.DarkIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.DefaultIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MaterialIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MerioIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramAquaIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramClassicIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramDefaultIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramNekoAquaIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramNekoMusheenIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramNekoNeonIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramNekoPremiumIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramNekoPusheenIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramNekoRainbowIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramNekoSpaceIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramNekoTurboIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramNoxIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramPremiumIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramThemedClassicIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramThemedXEyeIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramTurboIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MomogramVintageIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MusheenIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.NekoAquaIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.NekoMusheenIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.NekoNeonIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.NekoPremiumIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.NekoPusheenIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.NekoRainbowIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.NekoSpaceIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.NekoTurboIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.NeonIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.NoxIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.OldSchoolIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.PremiumIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.RainbowIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.SpaceIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.ThemedClassicIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.ThemedXEyeIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.TurboIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.messenger.VintageIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.ui.LaunchActivityRocketIcon}",
+  "ComponentInfo{org.telegram.messenger/org.telegram.ui.LaunchActivity}",
+]
+
+[[icon]]
+drawable = "signal"
+label = "Signal"
+category = "Social"
+hue = 214
+sat = 80
+components = [
+  "ComponentInfo{org.thoughtcrime.securesms/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.ConversationListActivity}",
+  "ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltBubbles}",
+  "ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltChat}",
+  "ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltColor}",
+  "ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltDarkVariant}",
+  "ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltDark}",
+  "ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltNews}",
+  "ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltNotes}",
+  "ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWaves}",
+  "ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWeather}",
+  "ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltWhite}",
+  "ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivityAltYellow}",
+  "ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.RoutingActivity}",
+]
+
+[[icon]]
+drawable = "messenger"
+label = "Messenger"
+category = "Social"
+hue = 265
+sat = 80
+components = [
+  "ComponentInfo{com.facebook.orca/.auth.StartScreenActivity}",
+  "ComponentInfo{com.facebook.orca/app.hushmessenger.extension.SettingsLauncher}",
+  "ComponentInfo{com.facebook.orca/com.facebook.orca.MainActivity}",
+  "ComponentInfo{com.facebook.orca/com.facebook.orca.auth.StartScreenActivity}",
+]
+
+[[icon]]
+drawable = "instagram"
+label = "Instagram"
+category = "Social"
+hue = 330
+sat = 80
+components = [
+  "ComponentInfo{com.instagram.android/.activity.MainTabActivity}",
+  "ComponentInfo{com.instagram.android/app.morphe.extension.instagram.launcher.original}",
+  "ComponentInfo{com.instagram.android/com.OM7753.gold.icon1}",
+  "ComponentInfo{com.instagram.android/com.instagram.android.InternalLauncher}",
+  "ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity.felipe}",
+  "ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity.humberto}",
+  "ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity.hushgram_hushgram}",
+  "ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity.ricky}",
+  "ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity.throwback}",
+  "ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity.uzo}",
+  "ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity13}",
+  "ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity14}",
+  "ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity15}",
+  "ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity1}",
+  "ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity2}",
+  "ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity3}",
+  "ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity}",
+  "ComponentInfo{com.instagram.android/com.instagram.android.iconone}",
+  "ComponentInfo{com.instagram.android/com.instagram.mainactivity.LauncherActivity}",
+]
+
+[[icon]]
+drawable = "facebook"
+label = "Facebook"
+category = "Social"
+hue = 220
+sat = 75
+components = [
+  "ComponentInfo{com.facebook.katana/com.facebook.katana.LoginActivity.blue_fb}",
+  "ComponentInfo{com.facebook.katana/com.facebook.katana.LoginActivity.dreamy_ic}",
+  "ComponentInfo{com.facebook.katana/com.facebook.katana.LoginActivity.fab_ic}",
+  "ComponentInfo{com.facebook.katana/com.facebook.katana.LoginActivity.fierce_ic}",
+  "ComponentInfo{com.facebook.katana/com.facebook.katana.LoginActivity.hushfacebook_hushfacebook_white_on_black}",
+  "ComponentInfo{com.facebook.katana/com.facebook.katana.LoginActivity.katana}",
+  "ComponentInfo{com.facebook.katana/com.facebook.katana.LoginActivity.loved_ic}",
+  "ComponentInfo{com.facebook.katana/com.facebook.katana.LoginActivity.quiet_cool}",
+  "ComponentInfo{com.facebook.katana/com.facebook.katana.LoginActivity.vaporwave_ic}",
+  "ComponentInfo{com.facebook.katana/com.facebook.katana.LoginActivity.worldcup_ic}",
+  "ComponentInfo{com.facebook.katana/com.facebook.katana.LoginActivity}",
+  "ComponentInfo{com.facebook.katana/com.facebook.katana.activity.media.CameraLauncherActivity}",
+  "ComponentInfo{com.facebook.katana/com.facebook.katana.orca.ThreadListLauncherActivity}",
+]
+
+[[icon]]
+drawable = "x"
+label = "X"
+category = "Social"
+hue = 0
+sat = 0
+components = [
+  "ComponentInfo{com.twitter.android/app.morphe.extension.twitter.appicon89}",
+  "ComponentInfo{com.twitter.android/app.revanced.extension.twitter.appicon26}",
+  "ComponentInfo{com.twitter.android/com.example.nm.TwitterLauncherMainActivity}",
+  "ComponentInfo{com.twitter.android/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.twitter.android/com.twitter.android.LoginActivity}",
+  "ComponentInfo{com.twitter.android/com.twitter.android.MainActivity}",
+  "ComponentInfo{com.twitter.android/com.twitter.android.StartActivity}",
+  "ComponentInfo{com.twitter.android/com.twitter.android.stub.MainActivity}",
+  "ComponentInfo{com.twitter.android/com.twitter.applib.StartActivity}",
+  "ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon10}",
+  "ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon11}",
+  "ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon12}",
+  "ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon13}",
+  "ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon14}",
+  "ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon1}",
+  "ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon25}",
+  "ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon2}",
+  "ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon3}",
+  "ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon4}",
+  "ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon5}",
+  "ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon6}",
+  "ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon7}",
+  "ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.icon8}",
+  "ComponentInfo{com.twitter.android/com.twitter.subscriptions.appicon.implementation.seasonal_icon20}",
+  "ComponentInfo{com.twitter.android/com.x.android.main.MainActivity}",
+  "ComponentInfo{com.twitter.android/com.x.appicon.icon10}",
+  "ComponentInfo{com.twitter.android/com.yrwl.admanager.bytedance.SplashActivity}",
+]
+
+[[icon]]
+drawable = "reddit"
+label = "Reddit"
+category = "Social"
+hue = 16
+sat = 100
+components = [
+  "ComponentInfo{com.reddit.frontpage/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.reddit.frontpage/com.reddit.frontpage.StartActivity}",
+  "ComponentInfo{com.reddit.frontpage/launcher.alien_blue}",
+  "ComponentInfo{com.reddit.frontpage/launcher.amazedoge}",
+  "ComponentInfo{com.reddit.frontpage/launcher.astronaut}",
+  "ComponentInfo{com.reddit.frontpage/launcher.brrr}",
+  "ComponentInfo{com.reddit.frontpage/launcher.chibi}",
+  "ComponentInfo{com.reddit.frontpage/launcher.classic}",
+  "ComponentInfo{com.reddit.frontpage/launcher.default}",
+  "ComponentInfo{com.reddit.frontpage/launcher.doge}",
+  "ComponentInfo{com.reddit.frontpage/launcher.mechasnoo}",
+  "ComponentInfo{com.reddit.frontpage/launcher.neon}",
+  "ComponentInfo{com.reddit.frontpage/launcher.pixels}",
+  "ComponentInfo{com.reddit.frontpage/launcher.planet}",
+  "ComponentInfo{com.reddit.frontpage/launcher.pullover}",
+  "ComponentInfo{com.reddit.frontpage/launcher.redditgifts}",
+  "ComponentInfo{com.reddit.frontpage/launcher.retro}",
+  "ComponentInfo{com.reddit.frontpage/launcher.stocks}",
+  "ComponentInfo{com.reddit.frontpage/launcher.tothemoon}",
+  "ComponentInfo{com.reddit.frontpage/launcher.vaporwave}",
+  "ComponentInfo{com.reddit.frontpage/launcher.vitruvian}",
+  "ComponentInfo{com.reddit.frontpage/launcher.wallstreet}",
+  "ComponentInfo{com.reddit.frontpage/launcher.worldcup2026}",
+]
+
+[[icon]]
+drawable = "discord"
+label = "Discord"
+category = "Social"
+hue = 235
+sat = 86
+components = [
+  "ComponentInfo{com.discord/com.bse.discord.lock.LockActivity}",
+  "ComponentInfo{com.discord/com.discord.MainActivity}",
+  "ComponentInfo{com.discord/com.discord.app.AppActivity$Main}",
+  "ComponentInfo{com.discord/com.discord.app.AppActivityMain}",
+  "ComponentInfo{com.discord/com.discord.app.AppActivity}",
+  "ComponentInfo{com.discord/com.discord.main.MainActivity}",
+  "ComponentInfo{com.discord/com.discord.main.MainAngry}",
+  "ComponentInfo{com.discord/com.discord.main.MainBeanie}",
+  "ComponentInfo{com.discord/com.discord.main.MainBlurpleTwilight}",
+  "ComponentInfo{com.discord/com.discord.main.MainBlush}",
+  "ComponentInfo{com.discord/com.discord.main.MainBrandDark}",
+  "ComponentInfo{com.discord/com.discord.main.MainBrandInverted}",
+  "ComponentInfo{com.discord/com.discord.main.MainCamo}",
+  "ComponentInfo{com.discord/com.discord.main.MainCherryBlossom}",
+  "ComponentInfo{com.discord/com.discord.main.MainCircuit}",
+  "ComponentInfo{com.discord/com.discord.main.MainClydeStein}",
+  "ComponentInfo{com.discord/com.discord.main.MainColorWave}",
+  "ComponentInfo{com.discord/com.discord.main.MainController}",
+  "ComponentInfo{com.discord/com.discord.main.MainDefault}",
+  "ComponentInfo{com.discord/com.discord.main.MainDrip}",
+  "ComponentInfo{com.discord/com.discord.main.MainGalaxy}",
+  "ComponentInfo{com.discord/com.discord.main.MainGaming}",
+  "ComponentInfo{com.discord/com.discord.main.MainHexagon}",
+  "ComponentInfo{com.discord/com.discord.main.MainHoloWaves}",
+  "ComponentInfo{com.discord/com.discord.main.MainInRainbows}",
+  "ComponentInfo{com.discord/com.discord.main.MainManga}",
+  "ComponentInfo{com.discord/com.discord.main.MainMatteDark}",
+  "ComponentInfo{com.discord/com.discord.main.MainMatteLight}",
+  "ComponentInfo{com.discord/com.discord.main.MainMidnightPrism}",
+  "ComponentInfo{com.discord/com.discord.main.MainMushroom}",
+  "ComponentInfo{com.discord/com.discord.main.MainPastel}",
+  "ComponentInfo{com.discord/com.discord.main.MainPirate}",
+  "ComponentInfo{com.discord/com.discord.main.MainSlimy}",
+  "ComponentInfo{com.discord/com.discord.main.MainSunset}",
+  "ComponentInfo{com.discord/com.discord.main.MainY2K}",
+  "ComponentInfo{com.discord/com.discord.main.MainZombie}",
+  "ComponentInfo{com.discord/com.discord.screens.ScreenAux$Main}",
+  "ComponentInfo{com.discord/com.discord.screens.ScreenAux}",
+  "ComponentInfo{com.discord/com.discord.screens.ScreenLoading}",
+  "ComponentInfo{com.discord/com.discord.screens.ScreenMain}",
+  "ComponentInfo{com.discord/com.discord.screens.loading.ScreenLoading}",
+  "ComponentInfo{com.discord/com.google.android.archive.ReactivateActivity}",
+]
+
+[[icon]]
+drawable = "snapchat"
+label = "Snapchat"
+category = "Social"
+hue = 56
+sat = 100
+components = [
+  "ComponentInfo{com.snapchat.android/.LandingPageActivity}",
+  "ComponentInfo{com.snapchat.android/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.snapchat.android/com.snap.mushroom.MushroomMainActivity}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.AiWaveAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.AntiqueVintageAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.BlackMarbleAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.BlackPantherAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.BlueDoodleAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.BluePrintAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.BlueSpectreAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.CherryBlossomAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.ChromeAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.ChromeDripAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.ClassicGhostAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.ColorRibbonsAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.CoquetteAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.CozyGradientAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.CrackedMirrorAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.CybersigilismAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.DeniseAbAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.DiwaliGoldFrameAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.DiwaliTypeAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.EasterBunnyAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.EdgyTextAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.EvilCatAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.FairyAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.FestiveGoldAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.FloatieAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.FuzzyFleeceAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.Gold2Alias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.GoldBAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.GoldenAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.GreenGhostAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.HomeActivity}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.Icon22Alias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.IridescentMarbleAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.JokerAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.LandingPageActivity}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.LatteArtAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.LauncherActivity}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.LavaAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.MappaBurlAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.MotionLinesAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.MummyGhostAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.MushroomAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.NeonAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.NeonGhostAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.NorthlightAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.NyeConfettiAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.NyeSnowAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.PicklesGhostAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.PinkNeonAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.PixelAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.Plus2Alias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.Plus3Alias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.PlusBlackAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.PlusGoldAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.PlushAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.PrideAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.PurpleAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.RainbowBacklightAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.RetroCartoonAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.RosegoldBlackAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.RubberhoseAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.SharpieDoodleAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.ShinyBalloonAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.SilkAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.SilverOnLeatherAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.SnapBalloonAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.SnapBlueAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.SnapClonesAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.SnapTrippyAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.SnappyDoodleAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.SparkleShimmerAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.SprayPaintAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.TealAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.TextMeltAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.Us2Alias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.VDayChromeAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.ValentinesLollipopAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.VampIridescentAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.VampireFangsAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.VaporwaveAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.VhsAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.WireframeAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.XrayGhostAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.Y2kSnapAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.YellowIridescentAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.YellowPinkAlias}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.deeplink.DeepLinkActivity}",
+  "ComponentInfo{com.snapchat.android/com.snapchat.android.thanksgivingleafAlias}",
+]
+
+[[icon]]
+drawable = "tiktok"
+label = "TikTok"
+category = "Social"
+hue = 345
+sat = 15
+components = [
+  "ComponentInfo{com.zhiliaoapp.musically/cat.narezany.margyt.Icon19}",
+  "ComponentInfo{com.zhiliaoapp.musically/cat.narezany.margyt.Icon20}",
+  "ComponentInfo{com.zhiliaoapp.musically/cat.narezany.margyt.IconDefault}",
+  "ComponentInfo{com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity}",
+  "ComponentInfo{com.zhiliaoapp.musically/com.ss.android.ugc.aweme.ttp.IconStock}",
+  "ComponentInfo{com.zhiliaoapp.musically/com.ss.android.ugc.trill.splash.I18nSplashActivity}",
+  "ComponentInfo{com.zhiliaoapp.musically/com.windukk.mod.icon.cheese}",
+  "ComponentInfo{com.zhiliaoapp.musically/com.windukk.mod.icon.default}",
+  "ComponentInfo{com.zhiliaoapp.musically/com.windukk.mod.icon.graffiti}",
+  "ComponentInfo{com.zhiliaoapp.musically/com.windukk.mod.icon.hlx}",
+  "ComponentInfo{com.zhiliaoapp.musically/com.windukk.mod.icon.md}",
+  "ComponentInfo{com.zhiliaoapp.musically/com.windukk.mod.icon.metal}",
+  "ComponentInfo{com.zhiliaoapp.musically/com.windukk.mod.icon.nostalgic}",
+  "ComponentInfo{com.zhiliaoapp.musically/com.windukk.mod.icon.parody}",
+  "ComponentInfo{com.zhiliaoapp.musically/com.zhiliaoapp.musically.MainActivity}",
+  "ComponentInfo{com.zhiliaoapp.musically/com.zhiliaoapp.musically.activity.SplashActivity}",
+  "ComponentInfo{com.zhiliaoapp.musically/com.zhiliaoapp.musically.mds.IconDefault}",
+]
+
+[[icon]]
+drawable = "pinterest"
+label = "Pinterest"
+category = "Social"
+hue = 338
+sat = 80
+components = [
+  "ComponentInfo{com.pinterest/.activity.PinterestActivity}",
+  "ComponentInfo{com.pinterest/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.pinterest/com.pinterest.LauncherActivity}",
+  "ComponentInfo{com.pinterest/com.pinterest.activity.ExperimentPinterestActivity}",
+  "ComponentInfo{com.pinterest/com.pinterest.activity.PinterestActivity}",
+  "ComponentInfo{com.pinterest/com.pinterest.classic.activity.PinterestActivity}",
+]
+
+[[icon]]
+drawable = "linkedin"
+label = "LinkedIn"
+category = "Social"
+hue = 201
+sat = 75
+components = [
+  "ComponentInfo{com.linkedin.android/.authenticator.LaunchActivity}",
+  "ComponentInfo{com.linkedin.android/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.MainActivity}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.AATestDefaultActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.BackToSchoolActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.BirthdayActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.CarnivalFestivalActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.DiwaliActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.EarthFestivalActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.FallFestivalActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.IndianIndependenceActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.IntlWomensDayActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.LaborDayActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.LaunchActivityDefault}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.LunarNewYearActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.NYEFestivalActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.PreInstallLaunchActivity}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.PremiumV1ActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.PremiumV2ActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.SpringActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.SummerSolsticeFestivalActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.WinterFestivalActivityAlias}",
+  "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.YIRActivityAlias}",
+]
+
+[[icon]]
+drawable = "spotify"
+label = "Spotify"
+category = "Media"
+hue = 141
+sat = 73
+components = [
+  "ComponentInfo{com.spotify.music/com.duapps.ad.DuAd}",
+  "ComponentInfo{com.spotify.music/com.google.android.apps.youtube.music.activities.MusicActivity}",
+  "ComponentInfo{com.spotify.music/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.spotify.music/com.ilv.vradio.MainActivity}",
+  "ComponentInfo{com.spotify.music/com.jojoy.delegate.JojoyInstallerActivity}",
+  "ComponentInfo{com.spotify.music/com.maxrave.simpmusic.AppIconLiquidGlass}",
+  "ComponentInfo{com.spotify.music/com.metrolist.music.MainActivityAlias}",
+  "ComponentInfo{com.spotify.music/com.min.n.MainActivity}",
+  "ComponentInfo{com.spotify.music/com.music.bitchord.MainActivity}",
+  "ComponentInfo{com.spotify.music/com.music.spotui.MainActivity}",
+  "ComponentInfo{com.spotify.music/com.pollock_roe.AppOpenAdActivity}",
+  "ComponentInfo{com.spotify.music/com.ryanheise.audioservice.AudioServiceActivity}",
+  "ComponentInfo{com.spotify.music/com.spotify.login.loginflowimpl.LoginActivity}",
+  "ComponentInfo{com.spotify.music/com.spotify.music.MainActivityAlias}",
+  "ComponentInfo{com.spotify.music/com.spotify.music.MainActivity}",
+  "ComponentInfo{com.spotify.music/com.spotify.music.ToastActivity}",
+  "ComponentInfo{com.spotify.music/com.spotify.music.main.MainScreenActivity}",
+  "ComponentInfo{com.spotify.music/io.github.darkplayoff.yayma.MainActivity}",
+  "ComponentInfo{com.spotify.music/ru.euphoria.moozza.MainActivity}",
+]
+
+[[icon]]
+drawable = "netflix"
+label = "Netflix"
+category = "Media"
+hue = 357
+sat = 90
+components = [
+  "ComponentInfo{com.netflix.mediaclient/com.battlenet.showguide.SplashActivity}",
+  "ComponentInfo{com.netflix.mediaclient/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.netflix.mediaclient/com.netflix.mediaclient.UIWebViewActivity}",
+  "ComponentInfo{com.netflix.mediaclient/com.netflix.mediaclient.UIWebViewTabletActivity}",
+  "ComponentInfo{com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity}",
+  "ComponentInfo{com.netflix.mediaclient/com.piyush.music.activities.main.MainActivity}",
+]
+
+[[icon]]
+drawable = "twitch"
+label = "Twitch"
+category = "Media"
+hue = 264
+sat = 80
+components = [
+  "ComponentInfo{tv.twitch.android.app/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{tv.twitch.android.app/io.github.jordanwoodson.extension.shared.settings.LurkIcon}",
+  "ComponentInfo{tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity}",
+  "ComponentInfo{tv.twitch.android.app/tv.twitch.android.apps.LandingActivity}",
+  "ComponentInfo{tv.twitch.android.app/tv.twitch.android.apps.SplashScreenActivity}",
+  "ComponentInfo{tv.twitch.android.app/tv.twitch.android.apps.TVLandingActivity}",
+  "ComponentInfo{tv.twitch.android.app/tv.twitch.android.apps.TwitchActivity}",
+  "ComponentInfo{tv.twitch.android.app/tv.twitch.starshot64.app.StarshotActivity}",
+]
+
+[[icon]]
+drawable = "amazon"
+label = "Amazon"
+category = "Shopping & money"
+hue = 30
+sat = 100
+components = [
+  "ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.amazonpay.AmazonPayHomeActivityAlias}",
+  "ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}",
+  "ComponentInfo{com.amazon.mShop.android.shopping/com.google.android.archive.ReactivateActivity}",
+]
+
+[[icon]]
+drawable = "paypal"
+label = "PayPal"
+category = "Shopping & money"
+hue = 215
+sat = 80
+components = [
+  "ComponentInfo{com.paypal.android.p2pmobile/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.GridLauncherActivity}",
+  "ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.HubActivity}",
+  "ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.activity.IntroActivity}",
+  "ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.p2p}",
+  "ComponentInfo{com.paypal.android.p2pmobile/com.paypal.android.p2pmobile.startup.activities.StartupActivity}",
+  "ComponentInfo{com.paypal.android.p2pmobile/com.paypal.oslo.app.MainActivity}",
+]
+
+[[icon]]
+drawable = "uber"
+label = "Uber"
+category = "Shopping & money"
+hue = 200
+sat = 12
+components = [
+  "ComponentInfo{com.ubercab/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.ubercab/com.ubercab.UBUberActivity}",
+  "ComponentInfo{com.ubercab/com.ubercab.activities.MapActivity}",
+  "ComponentInfo{com.ubercab/com.ubercab.presidio.app.core.root.RootActivity}",
+]
+
+[[icon]]
+drawable = "outlook"
+label = "Outlook"
+category = "Productivity"
+hue = 210
+sat = 90
+components = [
+  "ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivityEdu}",
+  "ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity}",
+  "ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainCalendarActivity}",
+  "ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.WearActivity}",
+  "ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.activities.HubActivity}",
+  "ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.ui.miit.MiitLauncherActivity}",
+]
+
+[[icon]]
+drawable = "slack"
+label = "Slack"
+category = "Productivity"
+hue = 330
+sat = 45
+components = [
+  "ComponentInfo{com.Slack/com.Slack.app.login.FSlackTryLogin}",
+  "ComponentInfo{com.Slack/com.Slack.ui.HomeActivity}",
+  "ComponentInfo{com.Slack/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.Slack/slack.app.HomeActivity}",
+  "ComponentInfo{com.Slack/slack.app.ui.HomeActivity}",
+  "ComponentInfo{com.Slack/slack.features.home.HomeActivity}",
+]
+
+[[icon]]
+drawable = "zoom"
+label = "Zoom"
+category = "Productivity"
+hue = 222
+sat = 90
+components = [
+  "ComponentInfo{us.zoom.videomeetings/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{us.zoom.videomeetings/com.zipow.videobox.LauncherActivity}",
+]
+
+[[icon]]
+drawable = "duolingo"
+label = "Duolingo"
+category = "Productivity"
+hue = 100
+sat = 80
+components = [
+  "ComponentInfo{com.duolingo/com.duolingo.app.BackgroundedLauncherBrokenHeart}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.BackgroundedLauncher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.ExtendedLauncher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.FixedRetentionChallengeLauncher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.InactiveBlackAndWhiteLauncherEyes}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.InactiveBlackAndWhiteLauncher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.InactiveBlobFishLauncher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.InactiveBoneLauncherBone}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.InactiveBoneLauncher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.InactiveChickenLauncher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.InactiveDarkLauncherLightBulb}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.InactiveDarkLauncher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.InactiveHorrorLauncher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.InactiveRockLauncherRock}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.InactiveRockLauncher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.InactiveScreamLauncherScream}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.InactiveScreamLauncher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.LaunchActivity}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.LoginActivity}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.PreStreakSaver1Launcher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.PreStreakSaver2Launcher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.PreStreakSaver3Launcher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.PreStreakSaver4Launcher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.PreStreakSaver5Launcher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.PreStreakSaver6Launcher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.PreStreakSaver7Launcher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.PreStreakSaver8Launcher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.PreStreakSaver9Launcher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher10}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher1}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher2}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher3}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher4}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher5}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher6}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher7}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.SeasonalLauncher8}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher1ExclamationMarks}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher1FrozenFace}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher1Siren}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher1Snowflake}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher1}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher2ExclamationMarks}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher2FrozenFace}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher2IceCube}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher2Siren}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher2Snowflake}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher2}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher3ExclamationMarks}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher3FrozenFace}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher3IceCube}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher3Siren}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher3Snowflake}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakFrozenLauncher3}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2AlarmClock}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2EmojiQuestionMark}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2ExclamationMarksPrefix}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2ExclamationMarks}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2Eyes}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2Hourglass}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2Siren}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher2}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3AlarmClock}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3EmojiQuestionMark}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3ExclamationMarks}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3Eyes}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3Hourglass}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3Interrobang}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3Siren}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher3}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4AlarmClock}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4EmojiQuestionMark}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4Hourglass}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4Interrobang}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher4}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5EmojiQuestionMark}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5Eyes}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5Hourglass}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5Interrobang}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher5}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6ExclamationMarksPrefix}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6Siren}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher6}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7EmojiQuestionMark}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7Siren}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher7}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherAlarmClock}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherEmojiQuestionMark}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherExclamationMarks}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherEyes}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherHourglass}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncherInterrobang}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSaverLauncher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.StreakSocietyLauncher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.UnhingedCryLauncherBrokenHeart}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.UnhingedCryLauncher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.UnhingedSickLauncherThermometer}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.UnhingedSickLauncher}",
+  "ComponentInfo{com.duolingo/com.duolingo.app.UnhingedStuffLauncher}",
+  "ComponentInfo{com.duolingo/com.google.android.archive.ReactivateActivity}",
+  "ComponentInfo{com.duolingo/com.min.n.MainActivity}",
+]
