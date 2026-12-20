@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Icon pack — style mockups</title>
+<style>
+  :root { --ink:#1b1b1f; --muted:#5f6068; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:#f4f3f7; color:var(--ink); }
+  header { max-width:1200px; margin:0 auto; padding:40px 24px 8px; }
+  h1 { font-size:28px; margin:0 0 8px; }
+  header p { margin:0; color:var(--muted); max-width:720px; line-height:1.5; }
+  .grid { max-width:1200px; margin:0 auto; padding:24px; display:grid; grid-template-columns:repeat(2,minmax(340px,420px)); justify-content:center; gap:28px; }
+  .card { background:#fff; border-radius:24px; padding:22px; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+  .card h2 { margin:0 0 4px; font-size:20px; }
+  .card h2 span { display:inline-block; width:28px; height:28px; line-height:28px; text-align:center; border-radius:8px; background:var(--ink); color:#fff; font-size:15px; margin-right:8px; }
+  .card .mix { font-size:13px; color:var(--muted); margin:0 0 14px; line-height:1.45; }
+  .card .mix b { color:var(--ink); font-weight:600; }
+  .phone { border-radius:34px; padding:34px 18px 26px; display:grid; grid-template-columns:repeat(4,1fr); gap:18px 6px; border:8px solid #111; }
+  .app { display:flex; flex-direction:column; align-items:center; gap:6px; }
+  .app svg { width:62px; height:62px; display:block; }
+  .app small { font-size:11px; color:#fff; text-shadow:0 1px 2px rgba(0,0,0,.45); }
+  .phone.light .app small { color:#222; text-shadow:none; }
+  .zoom { padding:6px 0; display:flex; justify-content:center; gap:18px; margin-top:18px; }
+  .zoom svg { width:104px; height:104px; }
+  footer { max-width:1200px; margin:0 auto; padding:0 24px 48px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>A + C, with muted colors</h1>
+  <p>All four use the gradient from A and C, a softer version of A's top highlight, and white symbols halfway between A's thin lines and C's bold ones. Two things change: the <b>shape</b> (squircle or circle, by row) and <b>how muted</b> the colors are (by column).</p>
+</header>
+<main class="grid" id="grid"></main>
+<footer>Tip: you can also ask for something in between, like "the squircle at about 65%".</footer>
+
+<script>
+// ---------- shapes ----------
+function squircle(n = 5, r = 50) {
+  const pts = [];
+  for (let i = 0; i < 360; i += 2) {
+    const t = i * Math.PI / 180, c = Math.cos(t), s = Math.sin(t);
+    const x = Math.sign(c) * Math.pow(Math.abs(c), 2 / n) * r + 50;
+    const y = Math.sign(s) * Math.pow(Math.abs(s), 2 / n) * r + 50;
+    pts.push(`${x.toFixed(2)},${y.toFixed(2)}`);
+  }
+  return "M" + pts.join("L") + "Z";
+}
+const SQUIRCLE = squircle();
+const CIRCLE = "M50,0A50,50 0 1 1 49.99,0Z";
+
+// ---------- glyphs (24x24, stroke-based) ----------
+function cog() {
+  let d = "";
+  for (let i = 0; i < 8; i++) {
+    const a = i * Math.PI / 4, c = Math.cos(a), s = Math.sin(a);
+    d += `M${(12 + c * 6.6).toFixed(2)} ${(12 + s * 6.6).toFixed(2)}L${(12 + c * 9).toFixed(2)} ${(12 + s * 9).toFixed(2)}`;
+  }
+  return `<circle cx="12" cy="12" r="6.6"/><circle cx="12" cy="12" r="2.6"/><path d="${d}"/>`;
+}
+const GLYPH = {
+  phone:   `<path d="M6.6 3.5h2.6l1.4 4-2 1.4a11 11 0 0 0 6.5 6.5l1.4-2 4 1.4v2.6a2 2 0 0 1-2 2A16 16 0 0 1 4.6 5.5a2 2 0 0 1 2-2z"/>`,
+  messages:`<path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7.5a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 3.5v-3.5A2.5 2.5 0 0 1 4 14z"/>`,
+  camera:  `<path d="M3 8.5A2.5 2.5 0 0 1 5.5 6H8l1.5-2h5L16 6h2.5A2.5 2.5 0 0 1 21 8.5v9a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/><circle cx="12" cy="13" r="3.6"/>`,
+  photos:  `<rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3.5 17l5-5.2 4 4 2.8-2.8 5.2 5"/><circle cx="16" cy="8.6" r="1.6"/>`,
+  mail:    `<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7.5l8 6 8-6"/>`,
+  maps:    `<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>`,
+  music:   `<path d="M9 17.5V5.5l11-2v12"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="15.5" r="2.5"/>`,
+  calendar:`<rect x="3.5" y="4.5" width="17" height="16" rx="2.5"/><path d="M3.5 9h17M8 3v3M16 3v3"/><text x="12" y="17.8" font-size="7.4" font-weight="700" text-anchor="middle" stroke="none" fill="currentColor" font-family="system-ui,sans-serif">20</text>`,
+  clock:   `<circle cx="12" cy="12" r="8.6"/><path d="M12 7v5.2l3.2 2"/>`,
+  weather: `<circle cx="9" cy="8.5" r="3.2"/><path d="M9 2.5v1M3 8.5h1M4.8 4.3l.7.7M13.2 4.3l-.7.7"/><path d="M8 20h9.5a3.5 3.5 0 0 0 .3-7 5 5 0 0 0-9.6 1.2A2.9 2.9 0 0 0 8 20z"/>`,
+  notes:   `<rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/>`,
+  settings: cog(),
+};
+const APPS = [
+  ["phone","Phone",142,70], ["messages","Messages",212,95], ["camera","Camera",230,10], ["photos","Photos",32,95],
+  ["mail","Mail",218,85], ["maps","Maps",168,70], ["music","Music",348,90], ["calendar","Calendar",4,85],
+  ["clock","Clock",250,12], ["weather","Weather",200,90], ["notes","Notes",46,100], ["settings","Settings",225,8],
+];
+const hsl = (h, s, l, a = 1) => `hsla(${h},${s}%,${l}%,${a})`;
+
+let uid = 0;
+function icon(app, style) {
+  const [key, , h, s] = app, id = "g" + (uid++);
+  const st = STYLES[style];
+  const p = st.paint(h, s, id);
+  return `<svg viewBox="0 0 100 100" aria-hidden="true">
+    <defs>${p.defs || ""}</defs>
+    <path d="${st.shape}" fill="${p.bg}" ${p.filter ? `filter="url(#${p.filter})"` : ""}/>
+    ${p.overlay || ""}
+    <g transform="translate(${st.inset},${st.inset}) scale(${(100 - 2 * st.inset) / 24})"
+       fill="${p.fill || "none"}" stroke="${p.ink}" stroke-width="${st.sw}" stroke-linecap="round" stroke-linejoin="round" style="color:${p.ink}">
+      ${GLYPH[key]}
+    </g>
+  </svg>`;
+}
+
+function blend(shape, mute) {
+  return (h, s, id) => {
+    const S = s * mute;
+    return {
+      defs: `<linearGradient id="${id}" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="${hsl(h + 8, S, s < 20 ? 60 : 63)}"/><stop offset="1" stop-color="${hsl(h - 8, S, s < 20 ? 36 : 45)}"/></linearGradient>
+             <linearGradient id="${id}h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>`,
+      bg: `url(#${id})`, overlay: `<path d="${shape}" fill="url(#${id}h)"/>`, ink: "#fff",
+    };
+  };
+}
+const WALL = "linear-gradient(165deg,#232a3d,#3d3550 55%,#7a6066)";
+const STYLES = {
+  A1: { title: "Squircle, a little muted", shape: SQUIRCLE, inset: 23, sw: 2.0, wall: WALL,
+        mix: "Colors at about <b>75%</b> strength. Still bright, but less like candy.", paint: blend(SQUIRCLE, 0.75) },
+  A2: { title: "Squircle, more muted", shape: SQUIRCLE, inset: 23, sw: 2.0, wall: WALL,
+        mix: "Colors at about <b>55%</b> strength. Dustier and more grown-up, but each app is still easy to tell apart.", paint: blend(SQUIRCLE, 0.55) },
+  C1: { title: "Circle, a little muted", shape: CIRCLE, inset: 24, sw: 2.0, wall: WALL,
+        mix: "Same colors as the first squircle, in the Pixel circle shape.", paint: blend(CIRCLE, 0.75) },
+  C2: { title: "Circle, more muted", shape: CIRCLE, inset: 24, sw: 2.0, wall: WALL,
+        mix: "Same colors as the second squircle, in the Pixel circle shape.", paint: blend(CIRCLE, 0.55) },
+};
+const grid = document.getElementById("grid");
+for (const k of Object.keys(STYLES)) {
+  const st = STYLES[k];
+  const apps = APPS.map(a => `<div class="app">${icon(a, k)}<small>${a[1]}</small></div>`).join("");
+  const zoom = [APPS[0], APPS[6], APPS[7]].map(a => icon(a, k)).join("");
+  grid.insertAdjacentHTML("beforeend", `
+    <section class="card">
+      <h2><span style="width:auto;padding:0 7px">${k}</span>${st.title}</h2>
+      <p class="mix">${st.mix}</p>
+      <div class="phone ${st.light ? "light" : ""}" style="background:${st.wall}">${apps}</div>
+      <div class="zoom">${zoom}</div>
+    </section>`);
+}
+</script>
+</body>
+</html>
