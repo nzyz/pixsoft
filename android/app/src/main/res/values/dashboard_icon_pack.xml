@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+
+    <!-- YOUR ICON PACK NAME -->
+    <string name="app_name">Pixsoft</string>
+
+    <string name="theme_title">Pixsoft</string>
+    <string name="theme_name">Pixsoft</string>
+
+    <string name="theme_author">Pixsoft</string>
+    <string name="developer_name">Pixsoft</string>
+    <string name="developerName">Pixsoft</string>
+    <string name="authorName">Pixsoft</string>
+
+    <string name="authorLink"></string>
+    <string name="developer_link"></string>
+
+    <string name="theme_description">Soft, muted icons that blend iOS and Pixel.</string>
+    <string name="theme_info">Soft, muted icons that blend iOS and Pixel.</string>
+    <string name="theme_ad_msg">Soft, muted icons that blend iOS and Pixel.</string>
+
+    <string name="theme_feature">feature</string>
+
+    <string name="theme_preview1">preview1</string>
+    <string name="theme_preview2">preview2</string>
+
+    <string name="iconpack">dev.pixsoft.icons</string>
+
+</resources>

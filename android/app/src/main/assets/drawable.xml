@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <version>1</version>
+    <category title="System"/>
+    <item drawable="phone"/>
+    <item drawable="messages"/>
+    <item drawable="contacts"/>
+    <item drawable="camera"/>
+    <item drawable="calendar"/>
+    <item drawable="clock"/>
+    <item drawable="calculator"/>
+    <item drawable="settings"/>
+    <item drawable="files"/>
+    <item drawable="weather"/>
+    <item drawable="recorder"/>
+    <category title="Google"/>
+    <item drawable="chrome"/>
+    <item drawable="gmail"/>
+    <item drawable="maps"/>
+    <item drawable="play_store"/>
+    <item drawable="photos"/>
+    <item drawable="youtube"/>
+    <item drawable="youtube_music"/>
+    <item drawable="google"/>
+    <item drawable="gemini"/>
+    <item drawable="drive"/>
+    <item drawable="keep"/>
+    <category title="Social"/>
+    <item drawable="whatsapp"/>
+    <item drawable="telegram"/>
+    <item drawable="signal"/>
+    <item drawable="messenger"/>
+    <item drawable="instagram"/>
+    <item drawable="facebook"/>
+    <item drawable="x"/>
+    <item drawable="reddit"/>
+    <item drawable="discord"/>
+    <item drawable="snapchat"/>
+    <item drawable="tiktok"/>
+    <item drawable="pinterest"/>
+    <item drawable="linkedin"/>
+    <category title="Media"/>
+    <item drawable="spotify"/>
+    <item drawable="netflix"/>
+    <item drawable="twitch"/>
+    <category title="Shopping &amp; money"/>
+    <item drawable="amazon"/>
+    <item drawable="paypal"/>
+    <item drawable="uber"/>
+    <category title="Productivity"/>
+    <item drawable="outlook"/>
+    <item drawable="slack"/>
+    <item drawable="zoom"/>
+    <item drawable="duolingo"/>
+</resources>
