@@ -8,20 +8,20 @@ from pathlib import Path
 
 from PIL import Image, UnidentifiedImageError
 
+from .appicon import app_icon_svg
 from .catalog import load_catalog
 from .compose import compose_icon_svg, compose_plain_svg
 from .render import render_png
 from .sheet import contact_sheet_html
 from .style import ICON_PX
 from .symbols import load_symbol
+from .wordmark import FONT, WordmarkError
 from .xmlout import ICONBACK, appfilter_xml, drawable_xml
 
 RES = Path("android/app/src/main/res")
 MANIFEST = Path("icons/generated.txt")  # tracked in git, so stale icons are found on any clone
 SHEET = Path("build/contact-sheet.html")
 ICONBACK_COLOR = (225, 8)
-LOGO = "pixsoft_logo"
-LOGO_COLOR = (250, 60)
 MIPMAPS = {"mdpi": 48, "hdpi": 72, "xhdpi": 96, "xxhdpi": 144, "xxxhdpi": 192}
 
 
@@ -85,10 +85,10 @@ def build(root: Path) -> BuildReport:
         else:
             raise BuildError(f"{entry.drawable}: no symbol (icons/symbols/{entry.drawable}.svg) "
                              f"and no manual PNG (icons/manual/{entry.drawable}.png)")
-    logo_path = symbols_dir / f"{LOGO}.svg"
-    if not logo_path.is_file():
-        raise BuildError(f"{LOGO}: missing icons/symbols/{LOGO}.svg (the Pixsoft app icon)")
-    logo = compose_icon_svg(*LOGO_COLOR, load_symbol(logo_path))
+    try:
+        logo = app_icon_svg(root / FONT)  # Pixsoft's own icon: white "p" on soft color clouds
+    except WordmarkError as err:
+        raise BuildError(f"Pixsoft app icon: {err}") from err
     for density, px in MIPMAPS.items():
         jobs.append((RES / f"mipmap-{density}/ic_launcher.png", lambda t, px=px: render_png(logo, t, px)))
     jobs.append((RES / "drawable-nodpi/ic_splash_screen.png", lambda t: render_png(logo, t, 576)))

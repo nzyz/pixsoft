@@ -29,11 +29,16 @@ class WordmarkError(RuntimeError):
     pass
 
 
-def wordmark_svg(font_path: Path) -> str:
+def load_glyphs(font_path: Path):
+    """The font's glyph set and character map; raises WordmarkError when the font is missing."""
     if not font_path.is_file():
         raise WordmarkError(f"missing font {font_path} (Fredoka Bold, see docs/brand/fonts/OFL.txt)")
     font = TTFont(font_path)
-    glyphs, cmap = font.getGlyphSet(), font.getBestCmap()
+    return font.getGlyphSet(), font.getBestCmap()
+
+
+def wordmark_svg(font_path: Path) -> str:
+    glyphs, cmap = load_glyphs(font_path)
 
     bounds = BoundsPen(glyphs)
     for char, _, _ in LETTERS:

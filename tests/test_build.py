@@ -1,3 +1,4 @@
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -6,6 +7,7 @@ import pytest
 from PIL import Image
 
 from generator.build import BuildError, build
+from generator.wordmark import FONT
 
 REPO = Path(__file__).resolve().parent.parent
 RING = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></svg>'
@@ -27,6 +29,7 @@ sat = 50
 components = [":CAMERA"]
 """
 RES = Path("android/app/src/main/res")
+REPO = Path(__file__).resolve().parent.parent
 
 
 def make_project(root: Path, manual_size=192) -> Path:
@@ -35,7 +38,8 @@ def make_project(root: Path, manual_size=192) -> Path:
     (root / RES).mkdir(parents=True)
     (root / "icons/icons.toml").write_text(CATALOG)
     (root / "icons/symbols/ring.svg").write_text(RING)
-    (root / "icons/symbols/pixsoft_logo.svg").write_text(RING)
+    (root / FONT).parent.mkdir(parents=True)
+    shutil.copy(REPO / FONT, root / FONT)
     Image.new("RGBA", (manual_size, manual_size), (255, 0, 0, 255)).save(root / "icons/manual/handmade.png")
     return root
 
@@ -138,3 +142,10 @@ def test_generated_list_is_not_in_ignored_build_dir(tmp_path):
     root = make_project(tmp_path)
     build(root)
     assert (root / "icons/generated.txt").is_file()
+
+
+def test_build_missing_font_fails(tmp_path):
+    root = make_project(tmp_path)
+    (root / FONT).unlink()
+    with pytest.raises(BuildError, match="Fredoka-Bold-latin.woff"):
+        build(root)

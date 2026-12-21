@@ -30,12 +30,12 @@ def test_every_entry_is_mapped():
     assert all(e.components for e in CATALOG)
 
 
-@pytest.mark.parametrize("name", [e.drawable for e in CATALOG] + ["pixsoft_logo"])
+@pytest.mark.parametrize("name", [e.drawable for e in CATALOG])
 def test_every_symbol_loads(name):
     assert load_symbol(SYMBOLS / f"{name}.svg")
 
 
-@pytest.mark.parametrize("name", [e.drawable for e in CATALOG] + ["pixsoft_logo"])
+@pytest.mark.parametrize("name", [e.drawable for e in CATALOG])
 def test_symbols_stay_in_live_area(name):
     """Render with the real 2.0 round stroke at 10 px per grid unit; ink must stay within 2..22."""
     inner = load_symbol(SYMBOLS / f"{name}.svg")
