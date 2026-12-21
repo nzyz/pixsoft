@@ -47,3 +47,10 @@ of the pack.
 ## Left to the builder
 
 Letter spacing, image size and highlight geometry, within the look above.
+
+## Amendment (2026-12-21, during the build)
+
+- Letter **i** uses hue 30 / sat 100 (Amazon in the catalog), not 28/80: after the
+  pack's muting, 28/80 rendered brown rather than orange.
+- Letter gradients use `objectBoundingBox` (as `compose.py` does), so each letter
+  shades over its own height.

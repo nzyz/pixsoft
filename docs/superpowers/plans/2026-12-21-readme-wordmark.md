@@ -62,3 +62,5 @@
 - [ ] **Step 4: README** — replace `# Pixsoft` with a centered `<h1 align="center"><img src="docs/brand/pixsoft-wordmark.svg" alt="pixsoft" width="600"></h1>` followed by the existing tagline centered; add `python -m generator wordmark` to Build; add a Credits line for Fredoka (OFL 1.1, Copyright 2016 The Fredoka Project Authors).
 - [ ] **Step 5: Verify** `pytest -q` passes; view the PNG on white and on GitHub dark (#0D1117) backgrounds.
 - [ ] **Step 6: Commit** `docs: wordmark header in README`.
+
+> **Amended during execution:** letter i is 30/100 and gradients use `objectBoundingBox`; see the spec's Amendment section.
