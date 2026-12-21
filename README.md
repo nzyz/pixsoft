@@ -1,6 +1,11 @@
-# Pixsoft
+<h1 align="center">
+  <img src="docs/brand/pixsoft-wordmark.svg" alt="pixsoft" width="600">
+</h1>
 
-An Android icon pack with soft, muted icons that blend the look of iOS and stock Pixel apps. Built on the open-source [CandyBar](https://github.com/zixpo/candybar) dashboard.
+<p align="center">
+  An Android icon pack with soft, muted icons that blend the look of iOS and stock Pixel apps.<br>
+  Built on the open-source <a href="https://github.com/zixpo/candybar">CandyBar</a> dashboard.
+</p>
 
 - **Look:** style A2: a rounded-square ("squircle") shape, a gentle color gradient, a light highlight across the top, and white line symbols. See `docs/mockups/icon-styles-v2.html`.
 - **Make or change icons:** see [`docs/icon-design-guide.md`](docs/icon-design-guide.md).
@@ -43,8 +48,9 @@ Every icon is drawn from one style definition (`generator/style.py`). Change a n
 ## Build
 
 ```bash
-.venv/bin/pytest                        # 142 tests: style, catalog, symbols, rendering, build, starter set
+.venv/bin/pytest                        # tests: style, catalog, symbols, rendering, build, starter set, wordmark
 .venv/bin/python -m generator build     # icons + XML + contact sheet
+.venv/bin/python -m generator wordmark  # README header (docs/brand/pixsoft-wordmark.svg and .png)
 cd android && ./gradlew :app:assembleRelease
 ```
 
@@ -85,3 +91,4 @@ These setting names come from Lawnchair's source (`15-dev` branch, checked 2026-
 - The `android/` project is based on [zixpo/candybar-sample](https://github.com/zixpo/candybar-sample) (commit `3bf109c`), Apache License 2.0, Copyright (c) 2014-2016 Dani Mahardhika. CandyBar library 3.23.0.
 - The component names in `icons/icons.toml` were collected from the public `appfilter.xml` files of [Arcticons](https://github.com/Arcticons-Team/Arcticons) and [Lawnicons](https://github.com/LawnchairLauncher/lawnicons). All icon artwork in this repository is drawn from scratch for Pixsoft.
 - Brand names belong to their owners. Pixsoft's symbols are simplified, original line drawings that help you recognize each app. They are not the brands' logo files.
+- The README header is drawn with [Fredoka](https://github.com/hafontia/Fredoka-One) Bold, Copyright 2016 The Fredoka Project Authors, licensed under the SIL Open Font License 1.1 (`docs/brand/fonts/OFL.txt`). Each letter uses one of the pack's seven color families: red, orange, yellow, green, blue, purple and pink.

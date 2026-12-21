@@ -78,3 +78,14 @@ def test_png_transparent(tmp_path):
     assert png_path == tmp_path / "docs/brand/pixsoft-wordmark.png"
     assert img.width == 1200 and img.mode == "RGBA"
     assert img.getpixel((0, 0))[3] == 0
+
+
+def test_cli_wordmark(tmp_path, capsys):
+    from generator.__main__ import main
+    assert main(["wordmark", "--root", str(tmp_path)]) == 1
+    assert "Fredoka-Bold-latin.woff" in capsys.readouterr().err
+    (tmp_path / FONT).parent.mkdir(parents=True)
+    shutil.copy(FONT_PATH, tmp_path / FONT)
+    assert main(["wordmark", "--root", str(tmp_path)]) == 0
+    assert (tmp_path / "docs/brand/pixsoft-wordmark.svg").is_file()
+    assert (tmp_path / "docs/brand/pixsoft-wordmark.png").is_file()
