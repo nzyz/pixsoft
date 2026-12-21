@@ -8,7 +8,9 @@ from fontTools.ttLib import TTFont
 from PIL import Image
 
 from generator.style import gradient_colors
-from generator.wordmark import FONT, LETTERS, WordmarkError, wordmark_svg, write_wordmark
+from generator.catalog import load_catalog
+from generator.wordmark import (FONT, LETTERS, SHOWCASE, WordmarkError, wordmark_svg, write_showcase,
+                                write_wordmark)
 
 ROOT = Path(__file__).resolve().parent.parent
 FONT_PATH = ROOT / FONT
@@ -69,10 +71,16 @@ def test_missing_font_errors(tmp_path):
         wordmark_svg(tmp_path / FONT)
 
 
+def _project(root: Path) -> Path:
+    (root / FONT).parent.mkdir(parents=True)
+    shutil.copy(FONT_PATH, root / FONT)
+    shutil.copytree(ROOT / "icons", root / "icons")
+    return root
+
+
 def test_png_transparent(tmp_path):
-    (tmp_path / FONT).parent.mkdir(parents=True)
-    shutil.copy(FONT_PATH, tmp_path / FONT)
-    svg_path, png_path = write_wordmark(tmp_path)
+    _project(tmp_path)
+    svg_path, png_path, _ = write_wordmark(tmp_path)
     assert svg_path == tmp_path / "docs/brand/pixsoft-wordmark.svg" and svg_path.is_file()
     img = Image.open(png_path)
     assert png_path == tmp_path / "docs/brand/pixsoft-wordmark.png"
@@ -84,8 +92,38 @@ def test_cli_wordmark(tmp_path, capsys):
     from generator.__main__ import main
     assert main(["wordmark", "--root", str(tmp_path)]) == 1
     assert "Fredoka-Bold-latin.woff" in capsys.readouterr().err
-    (tmp_path / FONT).parent.mkdir(parents=True)
-    shutil.copy(FONT_PATH, tmp_path / FONT)
+    _project(tmp_path)
     assert main(["wordmark", "--root", str(tmp_path)]) == 0
     assert (tmp_path / "docs/brand/pixsoft-wordmark.svg").is_file()
     assert (tmp_path / "docs/brand/pixsoft-wordmark.png").is_file()
+    assert (tmp_path / "docs/brand/pixsoft-showcase.png").is_file()
+
+
+def _hue_gap(a: int, b: int) -> int:
+    return min(abs(a - b), 360 - abs(a - b))
+
+
+def test_showcase_follows_letter_colors():
+    """One app per letter, each in that letter's color family: no grays, no repeats."""
+    assert SHOWCASE == ("calendar", "photos", "keep", "phone", "messages", "gemini", "instagram")
+    catalog = {e.drawable: e for e in load_catalog(ROOT / "icons/icons.toml")}
+    for app, (_, hue, _) in zip(SHOWCASE, LETTERS, strict=True):
+        assert catalog[app].sat >= 50, app
+        assert _hue_gap(catalog[app].hue, hue) <= 30, app
+
+
+def test_showcase_png(tmp_path):
+    path = write_showcase(_project(tmp_path))
+    assert path == tmp_path / "docs/brand/pixsoft-showcase.png"
+    img = Image.open(path)
+    assert img.width == 1200 and img.mode == "RGBA"
+    assert img.getpixel((0, 0))[3] == 0 and img.getpixel((img.width - 1, img.height - 1))[3] == 0
+    middle = [img.getpixel((x, img.height // 2))[3] > 0 for x in range(img.width)]
+    runs = sum(1 for i, on in enumerate(middle) if on and (i == 0 or not middle[i - 1]))
+    assert runs == 7
+
+
+def test_showcase_unknown_app_errors(tmp_path, monkeypatch):
+    monkeypatch.setattr("generator.wordmark.SHOWCASE", ("phone", "no_such_app"))
+    with pytest.raises(WordmarkError, match="no_such_app"):
+        write_showcase(_project(tmp_path))

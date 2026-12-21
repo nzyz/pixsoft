@@ -15,7 +15,7 @@ def main(argv=None) -> int:
     sub = parser.add_subparsers(dest="command", required=True)
     cmd = sub.add_parser("build", help="generate icons, XML and the contact sheet")
     cmd.add_argument("--root", type=Path, default=Path.cwd(), help="project root (default: current folder)")
-    cmd = sub.add_parser("wordmark", help="draw the README header (docs/brand/pixsoft-wordmark.svg and .png)")
+    cmd = sub.add_parser("wordmark", help="draw the README header and icon row (docs/brand/)")
     cmd.add_argument("--root", type=Path, default=Path.cwd(), help="project root (default: current folder)")
     args = parser.parse_args(argv)
     if args.command == "wordmark":

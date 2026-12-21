@@ -3,6 +3,10 @@
 </h1>
 
 <p align="center">
+  <img src="docs/brand/pixsoft-showcase.png" alt="Pixsoft icons for Calendar, Photos, Keep, Phone, Messages, Gemini and Instagram" width="600">
+</p>
+
+<p align="center">
   An Android icon pack with soft, muted icons that blend the look of iOS and stock Pixel apps.<br>
   Built on the open-source <a href="https://github.com/zixpo/candybar">CandyBar</a> dashboard.
 </p>
@@ -50,7 +54,7 @@ Every icon is drawn from one style definition (`generator/style.py`). Change a n
 ```bash
 .venv/bin/pytest                        # tests: style, catalog, symbols, rendering, build, starter set, wordmark
 .venv/bin/python -m generator build     # icons + XML + contact sheet
-.venv/bin/python -m generator wordmark  # README header (docs/brand/pixsoft-wordmark.svg and .png)
+.venv/bin/python -m generator wordmark  # README header and icon row (docs/brand/)
 cd android && ./gradlew :app:assembleRelease
 ```
 

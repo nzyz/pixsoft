@@ -5,6 +5,7 @@ shows it the same everywhere) and filled like an icon background: the pack's
 gradient for that color family, plus the soft white highlight across the top.
 """
 
+import io
 from pathlib import Path
 
 import cairosvg
@@ -12,7 +13,12 @@ from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.ttLib import TTFont
 
+from PIL import Image
+
+from .catalog import load_catalog
+from .compose import compose_icon_svg
 from .style import HIGHLIGHT_OPACITY, gradient_colors
+from .symbols import load_symbol
 
 # Letter, hue, saturation: the pack's seven color families (icons/icons.toml).
 LETTERS = (("p", 2, 90), ("i", 30, 100), ("x", 46, 100), ("s", 150, 70),
@@ -21,6 +27,11 @@ FONT = Path("docs/brand/fonts/Fredoka-Bold-latin.woff")
 SVG_OUT = Path("docs/brand/pixsoft-wordmark.svg")
 PNG_OUT = Path("docs/brand/pixsoft-wordmark.png")
 PNG_WIDTH = 1200
+# The row of icons under the header: one app per letter, in that letter's color.
+SHOWCASE = ("calendar", "photos", "keep", "phone", "messages", "gemini", "instagram")
+SHOWCASE_OUT = Path("docs/brand/pixsoft-showcase.png")
+SHOWCASE_ICON = 128     # px in the 1200 px row (64 px on the README at width 600)
+SHOWCASE_MARGIN = 14    # px at each end: the header's padding at 1200 px wide
 PAD = 40        # font units around the word
 TRACKING = 12   # extra font units between letters
 
@@ -71,10 +82,34 @@ def wordmark_svg(font_path: Path) -> str:
             + "\n  ".join(body) + "\n</svg>\n")
 
 
+def write_showcase(root: Path) -> Path:
+    """Render the SHOWCASE apps as one evenly spaced row, as wide as the header PNG."""
+    catalog = {e.drawable: e for e in load_catalog(root / "icons/icons.toml")}
+    row = Image.new("RGBA", (PNG_WIDTH, SHOWCASE_ICON), (0, 0, 0, 0))
+    gap = (PNG_WIDTH - 2 * SHOWCASE_MARGIN - len(SHOWCASE) * SHOWCASE_ICON) / (len(SHOWCASE) - 1)
+    for i, app in enumerate(SHOWCASE):
+        if app not in catalog:
+            raise WordmarkError(f"showcase app {app!r} is not in icons/icons.toml")
+        manual = root / "icons/manual" / f"{app}.png"
+        if manual.is_file():
+            icon = Image.open(manual).convert("RGBA").resize((SHOWCASE_ICON, SHOWCASE_ICON), Image.LANCZOS)
+        else:
+            entry = catalog[app]
+            svg = compose_icon_svg(entry.hue, entry.sat, load_symbol(root / "icons/symbols" / f"{app}.svg"))
+            png = cairosvg.svg2png(bytestring=svg.encode(), output_width=SHOWCASE_ICON,
+                                   output_height=SHOWCASE_ICON)
+            icon = Image.open(io.BytesIO(png)).convert("RGBA")
+        row.alpha_composite(icon, (round(SHOWCASE_MARGIN + i * (SHOWCASE_ICON + gap)), 0))
+    out = root / SHOWCASE_OUT
+    out.parent.mkdir(parents=True, exist_ok=True)
+    row.save(out)
+    return out
+
+
 def write_wordmark(root: Path) -> list[Path]:
     svg = wordmark_svg(root / FONT)
     svg_path, png_path = root / SVG_OUT, root / PNG_OUT
     svg_path.parent.mkdir(parents=True, exist_ok=True)
     svg_path.write_text(svg)
     cairosvg.svg2png(bytestring=svg.encode(), write_to=str(png_path), output_width=PNG_WIDTH)
-    return [svg_path, png_path]
+    return [svg_path, png_path, write_showcase(root)]
