@@ -1,8 +1,17 @@
 apply plugin: 'com.android.application'
 
-// Release signing: android/keystore.properties (never committed) points at the owner's keystore.
+// Release signing: keystore.properties (never committed) points at the owner's keystore.
+// It is read from $PIXSOFT_KEYSTORE if set (android/build-release.sh sets it), else android/.
+// storeFile is looked up next to keystore.properties first, then in android/app/ as before.
 def keystoreProps = new Properties()
-def keystoreFile = rootProject.file('keystore.properties')
+def keystoreEnv = System.getenv('PIXSOFT_KEYSTORE')
+def keystoreFile = keystoreEnv ? new File(keystoreEnv) : rootProject.file('keystore.properties')
+def storeFileFor = { String name ->
+    def candidate = new File(name)
+    if (candidate.isAbsolute()) return candidate
+    def beside = new File(keystoreFile.parentFile, name)
+    return beside.exists() ? beside : file(name)
+}
 if (keystoreFile.exists()) {
     keystoreFile.withInputStream { keystoreProps.load(it) }
 }
@@ -13,7 +22,7 @@ android {
     signingConfigs {
         release {
             if (keystoreFile.exists()) {
-                storeFile file(keystoreProps['storeFile'])
+                storeFile storeFileFor(keystoreProps['storeFile'])
                 storePassword keystoreProps['storePassword']
                 keyAlias keystoreProps['keyAlias']
                 keyPassword keystoreProps['keyPassword']
