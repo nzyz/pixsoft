@@ -127,3 +127,13 @@ def test_showcase_unknown_app_errors(tmp_path, monkeypatch):
     monkeypatch.setattr("generator.wordmark.SHOWCASE", ("phone", "no_such_app"))
     with pytest.raises(WordmarkError, match="no_such_app"):
         write_showcase(_project(tmp_path))
+
+
+def test_cli_wordmark_bad_row_writes_nothing(tmp_path, capsys):
+    from generator.__main__ import main
+    _project(tmp_path)
+    (tmp_path / "icons/symbols/keep.svg").unlink()
+    assert main(["wordmark", "--root", str(tmp_path)]) == 1
+    assert "keep" in capsys.readouterr().err
+    assert not (tmp_path / "docs/brand/pixsoft-wordmark.svg").exists()
+    assert not (tmp_path / "docs/brand/pixsoft-showcase.png").exists()

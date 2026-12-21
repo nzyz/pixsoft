@@ -15,10 +15,10 @@ from fontTools.ttLib import TTFont
 
 from PIL import Image
 
-from .catalog import load_catalog
+from .catalog import CatalogError, load_catalog
 from .compose import compose_icon_svg
 from .style import HIGHLIGHT_OPACITY, gradient_colors
-from .symbols import load_symbol
+from .symbols import SymbolError, load_symbol
 
 # Letter, hue, saturation: the pack's seven color families (icons/icons.toml).
 LETTERS = (("p", 2, 90), ("i", 30, 100), ("x", 46, 100), ("s", 150, 70),
@@ -82,8 +82,15 @@ def wordmark_svg(font_path: Path) -> str:
             + "\n  ".join(body) + "\n</svg>\n")
 
 
-def write_showcase(root: Path) -> Path:
-    """Render the SHOWCASE apps as one evenly spaced row, as wide as the header PNG."""
+def showcase_image(root: Path) -> Image.Image:
+    """The SHOWCASE apps as one evenly spaced row, as wide as the header PNG (nothing written)."""
+    try:
+        return _showcase_image(root)
+    except (CatalogError, SymbolError, OSError) as err:
+        raise WordmarkError(f"icon row: {err}") from err
+
+
+def _showcase_image(root: Path) -> Image.Image:
     catalog = {e.drawable: e for e in load_catalog(root / "icons/icons.toml")}
     row = Image.new("RGBA", (PNG_WIDTH, SHOWCASE_ICON), (0, 0, 0, 0))
     gap = (PNG_WIDTH - 2 * SHOWCASE_MARGIN - len(SHOWCASE) * SHOWCASE_ICON) / (len(SHOWCASE) - 1)
@@ -100,6 +107,14 @@ def write_showcase(root: Path) -> Path:
                                    output_height=SHOWCASE_ICON)
             icon = Image.open(io.BytesIO(png)).convert("RGBA")
         row.alpha_composite(icon, (round(SHOWCASE_MARGIN + i * (SHOWCASE_ICON + gap)), 0))
+    return row
+
+
+def write_showcase(root: Path) -> Path:
+    return _save_showcase(root, showcase_image(root))
+
+
+def _save_showcase(root: Path, row: Image.Image) -> Path:
     out = root / SHOWCASE_OUT
     out.parent.mkdir(parents=True, exist_ok=True)
     row.save(out)
@@ -107,9 +122,11 @@ def write_showcase(root: Path) -> Path:
 
 
 def write_wordmark(root: Path) -> list[Path]:
+    """Write the header SVG and PNG and the icon row; checks every input before writing any file."""
     svg = wordmark_svg(root / FONT)
+    row = showcase_image(root)
     svg_path, png_path = root / SVG_OUT, root / PNG_OUT
     svg_path.parent.mkdir(parents=True, exist_ok=True)
     svg_path.write_text(svg)
     cairosvg.svg2png(bytestring=svg.encode(), write_to=str(png_path), output_width=PNG_WIDTH)
-    return [svg_path, png_path, write_showcase(root)]
+    return [svg_path, png_path, _save_showcase(root, row)]
