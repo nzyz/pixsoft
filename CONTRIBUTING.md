@@ -18,15 +18,15 @@ highlight, every size, and the launcher mapping.
 
 ## Access
 
-The repository is private. To contribute, ask the owner ([@nzyz](https://github.com/nzyz)) to
-add you as a collaborator. Then use a branch in this repository instead of a fork.
+Anyone can contribute: fork the repository on GitHub (**Fork** at the top of the repository
+page), work in your fork, and open a pull request back into `nzyz/pixsoft`.
 
 ## 1. Set up (once)
 
 You need Python 3.13 and Git. You only need the Android tools to build the app, not to add icons.
 
 ```bash
-git clone https://github.com/nzyz/pixsoft.git
+git clone https://github.com/<your-username>/pixsoft.git    # your fork
 cd pixsoft
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
@@ -107,8 +107,8 @@ components = ["ComponentInfo{org.mozilla.firefox/org.mozilla.firefox.App}"]
      `android/app/src/main/res/drawable-nodpi/`, `android/app/src/main/res/xml/appfilter.xml`,
      `android/app/src/main/res/xml/drawable.xml` and `icons/generated.txt`
 3. Use a message like `feat: Firefox icon` (or `fix: sharper Gmail icon` for a change).
-4. Push and open a pull request into `main`. Include a screenshot of your icon from the
-   contact sheet.
+4. Push the branch to your fork and open a pull request into `nzyz/pixsoft` `main`. Include a
+   screenshot of your icon from the contact sheet.
 
 ### Checklist (copy into your pull request)
 
