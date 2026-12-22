@@ -1,6 +1,7 @@
 # Pixsoft icon catalog. One [[icon]] table per drawable; see docs/icon-design-guide.md section 4.
 # Component names were taken from the appfilter.xml files of two maintained open-source icon packs
 # (Arcticons and Lawnicons, fetched 2026-12-20). Generic ':NAME' entries are launcher-wide fallbacks.
+# Apps added 2026-12-22 use the component names from an in-app icon request.
 
 [[icon]]
 drawable = "phone"
@@ -70,6 +71,7 @@ components = [
   "ComponentInfo{com.google.android.GoogleCamera/com.android.camera.CameraLauncher}",
   "ComponentInfo{com.google.android.GoogleCamera/com.android.camera.SecureCameraActivity}",
   "ComponentInfo{com.google.android.GoogleCamera/com.android.camera.VideoCamera}",
+  "ComponentInfo{com.google.android.GoogleCamera.morphe/com.android.camera.CameraLauncher}",
 ]
 
 [[icon]]
@@ -254,6 +256,16 @@ components = [
 ]
 
 [[icon]]
+drawable = "terminal"
+label = "Terminal"
+category = "System"
+hue = 155
+sat = 60
+components = [
+  "ComponentInfo{com.android.virtualization.terminal/com.android.virtualization.terminal.new2.ui.MainActivity}",
+]
+
+[[icon]]
 drawable = "chrome"
 label = "Chrome"
 category = "Google"
@@ -302,6 +314,7 @@ components = [
   "ComponentInfo{com.google.android.apps.maps/com.google.android.maps.driveabout.app.NavigationActivity}",
   "ComponentInfo{com.google.android.apps.maps/com.google.android.maps.driveabout.app.SearchActivity}",
   "ComponentInfo{com.google.android.apps.maps/com.google.android.maps.driveabout.app.SettingsActivity}",
+  "ComponentInfo{org.ungoogled.android.apps.maps/com.google.android.maps.MapsActivity}",
 ]
 
 [[icon]]
@@ -356,6 +369,7 @@ components = [
   "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell}",
   "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.tablet.HomeActivity}",
   "ComponentInfo{com.google.android.youtube/net.ogmods.youtube.OGDownloadManager1}",
+  "ComponentInfo{app.morphe.android.youtube/app.morphe.android.youtube.morphe_black_1}",
 ]
 
 [[icon]]
@@ -435,6 +449,146 @@ components = [
   "ComponentInfo{com.google.android.keep/com.google.android.keep.activities.ListDetailsActivity}",
   "ComponentInfo{com.google.android.keep/com.google.android.keep.activities.NoteToSelfActivity}",
   "ComponentInfo{com.google.android.keep/com.google.android.keep.homescreenwidget.WidgetIntentResolverActivity}",
+]
+
+[[icon]]
+drawable = "find_hub"
+label = "Find Hub"
+category = "Google"
+hue = 120
+sat = 60
+components = [
+  "ComponentInfo{com.google.android.apps.adm/com.google.android.apps.adm.activities.MainActivity}",
+]
+
+[[icon]]
+drawable = "gboardwu"
+label = "GboardWu"
+category = "Google"
+hue = 230
+sat = 80
+components = [
+  "ComponentInfo{dev.jason.com.google.android.inputmethod.latin/com.google.android.libraries.inputmethod.launcher.LauncherActivity}",
+]
+
+[[icon]]
+drawable = "google_one"
+label = "Google One"
+category = "Google"
+hue = 200
+sat = 85
+components = [
+  "ComponentInfo{com.google.android.apps.subscriptions.red/com.google.android.apps.subscriptions.red.LauncherActivity}",
+]
+
+[[icon]]
+drawable = "google_tv"
+label = "Google TV"
+category = "Google"
+hue = 240
+sat = 70
+components = [
+  "ComponentInfo{com.google.android.videos/com.google.android.videos.GoogleTvEntryPoint}",
+]
+
+[[icon]]
+drawable = "lens"
+label = "Lens"
+category = "Google"
+hue = 212
+sat = 80
+components = [
+  "ComponentInfo{com.google.ar.lens/com.google.vr.apps.ornament.app.lens.LensLauncherActivity}",
+]
+
+[[icon]]
+drawable = "live_transcribe"
+label = "Live Transcribe"
+category = "Google"
+hue = 136
+sat = 60
+components = [
+  "ComponentInfo{com.google.audio.hearing.visualization.accessibility.scribe/com.google.audio.hearing.visualization.accessibility.scribe.LauncherActivity}",
+]
+
+[[icon]]
+drawable = "meet"
+label = "Meet"
+category = "Google"
+hue = 52
+sat = 95
+components = [
+  "ComponentInfo{com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivity}",
+]
+
+[[icon]]
+drawable = "my_pixel"
+label = "My Pixel"
+category = "Google"
+hue = 220
+sat = 12
+components = [
+  "ComponentInfo{com.google.android.apps.tips/com.google.android.apps.tips.fortnite.p9.blk}",
+]
+
+[[icon]]
+drawable = "notebook"
+label = "Notebook"
+category = "Google"
+hue = 248
+sat = 75
+components = [
+  "ComponentInfo{com.google.android.apps.labs.language.tailwind/com.google.android.apps.labs.language.tailwind.MainActivityDev}",
+]
+
+[[icon]]
+drawable = "now_playing"
+label = "Now Playing"
+category = "Google"
+hue = 216
+sat = 75
+components = [
+  "ComponentInfo{com.google.android.apps.pixel.nowplaying/com.google.android.apps.pixel.nowplaying.mainscreen.NowPlayingMainActivity}",
+]
+
+[[icon]]
+drawable = "pixel_studio"
+label = "Pixel Studio"
+category = "Google"
+hue = 295
+sat = 60
+components = [
+  "ComponentInfo{com.google.android.apps.pixel.creativeassistant/com.google.android.apps.pixel.merlin.tiktok.app.MainActivity}",
+]
+
+[[icon]]
+drawable = "safety"
+label = "Safety"
+category = "Google"
+hue = 356
+sat = 75
+components = [
+  "ComponentInfo{com.google.android.apps.safetyhub/com.google.android.apps.safetyhub.LauncherActivity}",
+]
+
+[[icon]]
+drawable = "screenshots"
+label = "Screenshots"
+category = "Google"
+hue = 224
+sat = 80
+components = [
+  "ComponentInfo{com.google.android.apps.pixel.agent/com.google.android.apps.pixel.agent.app.ui.browser.BrowserActivity}",
+]
+
+[[icon]]
+drawable = "wallet"
+label = "Wallet"
+category = "Google"
+hue = 146
+sat = 65
+components = [
+  "ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity}",
 ]
 
 [[icon]]
@@ -1019,6 +1173,26 @@ components = [
 ]
 
 [[icon]]
+drawable = "boost"
+label = "Boost"
+category = "Social"
+hue = 28
+sat = 90
+components = [
+  "ComponentInfo{com.rubenmayayo.reddit/com.rubenmayayo.reddit.ui.submissions.subreddit.MainActivity}",
+]
+
+[[icon]]
+drawable = "vendroid"
+label = "Vendroid"
+category = "Social"
+hue = 300
+sat = 60
+components = [
+  "ComponentInfo{com.nin0dev.vendroid/com.nin0dev.vendroid.MainMainActivity}",
+]
+
+[[icon]]
 drawable = "spotify"
 label = "Spotify"
 category = "Media"
@@ -1079,6 +1253,36 @@ components = [
 ]
 
 [[icon]]
+drawable = "anker_soundcore"
+label = "Anker soundcore"
+category = "Media"
+hue = 195
+sat = 90
+components = [
+  "ComponentInfo{com.oceanwing.soundcore/com.oceanwing.soundcore.activity.WelcomeActivity}",
+]
+
+[[icon]]
+drawable = "meta_horizon"
+label = "Meta Horizon"
+category = "Media"
+hue = 215
+sat = 15
+components = [
+  "ComponentInfo{com.oculus.twilight/com.oculus.twilight.crossapp.activity.XOCLoginActivity}",
+]
+
+[[icon]]
+drawable = "steam"
+label = "Steam"
+category = "Media"
+hue = 208
+sat = 45
+components = [
+  "ComponentInfo{com.valvesoftware.android.steam.community/com.valvesoftware.android.steam.community.MainActivity}",
+]
+
+[[icon]]
 drawable = "amazon"
 label = "Amazon"
 category = "Shopping & money"
@@ -1117,6 +1321,176 @@ components = [
   "ComponentInfo{com.ubercab/com.ubercab.UBUberActivity}",
   "ComponentInfo{com.ubercab/com.ubercab.activities.MapActivity}",
   "ComponentInfo{com.ubercab/com.ubercab.presidio.app.core.root.RootActivity}",
+]
+
+[[icon]]
+drawable = "blue_rewards"
+label = "Blue Rewards"
+category = "Shopping & money"
+hue = 200
+sat = 85
+components = [
+  "ComponentInfo{com.airmiles/com.airmiles.MainActivity}",
+]
+
+[[icon]]
+drawable = "bmo"
+label = "BMO"
+category = "Shopping & money"
+hue = 205
+sat = 90
+components = [
+  "ComponentInfo{com.bmo.mobile/com.bmo.mobile.MainActivity}",
+]
+
+[[icon]]
+drawable = "coinbase"
+label = "Coinbase"
+category = "Shopping & money"
+hue = 221
+sat = 95
+components = [
+  "ComponentInfo{com.coinbase.android/com.coinbase.retailnativeruntime.LaunchActivity}",
+]
+
+[[icon]]
+drawable = "doordash"
+label = "DoorDash"
+category = "Shopping & money"
+hue = 10
+sat = 95
+components = [
+  "ComponentInfo{com.dd.doordash/com.doordash.consumer.ui.login.LauncherActivity}",
+]
+
+[[icon]]
+drawable = "eq_bank"
+label = "EQ Bank"
+category = "Shopping & money"
+hue = 46
+sat = 95
+components = [
+  "ComponentInfo{com.eqbank.eqbank/com.eqbank.view.MainActivity}",
+]
+
+[[icon]]
+drawable = "flipp"
+label = "Flipp"
+category = "Shopping & money"
+hue = 190
+sat = 65
+components = [
+  "ComponentInfo{com.wishabi.flipp/com.wishabi.flipp.ui.launcher.DefaultLauncherActivity}",
+]
+
+[[icon]]
+drawable = "foot_locker"
+label = "Foot Locker"
+category = "Shopping & money"
+hue = 358
+sat = 80
+components = [
+  "ComponentInfo{com.footlocker.approved/com.footlocker.mobileapp.universalapplication.MainActivity}",
+]
+
+[[icon]]
+drawable = "kijiji"
+label = "Kijiji"
+category = "Shopping & money"
+hue = 278
+sat = 60
+components = [
+  "ComponentInfo{com.ebay.kijiji.ca/com.ebay.kijiji.ca.MainActivity}",
+]
+
+[[icon]]
+drawable = "lyft"
+label = "Lyft"
+category = "Shopping & money"
+hue = 318
+sat = 90
+components = [
+  "ComponentInfo{me.lyft.android/me.lyft.android.ui.MainActivity}",
+]
+
+[[icon]]
+drawable = "mybluecross"
+label = "mybluecross"
+category = "Shopping & money"
+hue = 212
+sat = 85
+components = [
+  "ComponentInfo{ca.bluecross.mb.android.mybluecross/ca.bluecross.mb.android.mybluecross.MainActivity}",
+]
+
+[[icon]]
+drawable = "nike"
+label = "Nike"
+category = "Shopping & money"
+hue = 20
+sat = 12
+components = [
+  "ComponentInfo{com.nike.omega/com.nike.omega.MainActivityDefault}",
+]
+
+[[icon]]
+drawable = "rbc_mobile"
+label = "RBC Mobile"
+category = "Shopping & money"
+hue = 218
+sat = 85
+components = [
+  "ComponentInfo{com.rbc.mobile.android/com.rbc.mobile.bud.pre_auth.common.activity.SplashActivity}",
+]
+
+[[icon]]
+drawable = "shakepay"
+label = "Shakepay"
+category = "Shopping & money"
+hue = 196
+sat = 85
+components = [
+  "ComponentInfo{com.shaketh/com.shaketh.MainActivity}",
+]
+
+[[icon]]
+drawable = "shop"
+label = "Shop"
+category = "Shopping & money"
+hue = 256
+sat = 85
+components = [
+  "ComponentInfo{com.shopify.arrive/com.shopify.shopnativeandroid.MainActivity}",
+]
+
+[[icon]]
+drawable = "skip"
+label = "Skip"
+category = "Shopping & money"
+hue = 26
+sat = 95
+components = [
+  "ComponentInfo{com.ncconsulting.skipthedishes_android/ca.skipthedishes.customer.features.splash.ui.SplashActivity}",
+]
+
+[[icon]]
+drawable = "temu"
+label = "Temu"
+category = "Shopping & money"
+hue = 18
+sat = 100
+components = [
+  "ComponentInfo{com.einnovation.temu/com.baogong.splash.activity.MainFrameActivity}",
+]
+
+[[icon]]
+drawable = "uber_eats"
+label = "Uber Eats"
+category = "Shopping & money"
+hue = 145
+sat = 70
+components = [
+  "ComponentInfo{com.ubercab.eats/com.ubercab.eats.core.activity.LauncherActivity}",
 ]
 
 [[icon]]
@@ -1268,4 +1642,394 @@ components = [
   "ComponentInfo{com.duolingo/com.duolingo.app.UnhingedStuffLauncher}",
   "ComponentInfo{com.duolingo/com.google.android.archive.ReactivateActivity}",
   "ComponentInfo{com.duolingo/com.min.n.MainActivity}",
+]
+
+[[icon]]
+drawable = "claude"
+label = "Claude"
+category = "Productivity"
+hue = 16
+sat = 75
+components = [
+  "ComponentInfo{com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity}",
+]
+
+[[icon]]
+drawable = "dayforce"
+label = "Dayforce"
+category = "Productivity"
+hue = 235
+sat = 80
+components = [
+  "ComponentInfo{com.dayforce.mobile/com.dayforce.mobile.ui_login.AppStartActivity}",
+]
+
+[[icon]]
+drawable = "iliquid"
+label = "iLiquid"
+category = "Productivity"
+hue = 195
+sat = 90
+components = [
+  "ComponentInfo{com.eatos.iliquidos/com.eatos.iliquidos.MainActivity}",
+]
+
+[[icon]]
+drawable = "miplus"
+label = "MiPlus"
+category = "Productivity"
+hue = 250
+sat = 80
+components = [
+  "ComponentInfo{com.eatos.mpux/com.eatos.mpux.MainActivity}",
+]
+
+[[icon]]
+drawable = "proton_mail"
+label = "Proton Mail"
+category = "Productivity"
+hue = 262
+sat = 85
+components = [
+  "ComponentInfo{ch.protonmail.android/ch.protonmail.android.RoutingActivity}",
+]
+
+[[icon]]
+drawable = "qarrot"
+label = "Qarrot"
+category = "Productivity"
+hue = 28
+sat = 90
+components = [
+  "ComponentInfo{com.qarrot.www/com.qarrot.www.MainActivity}",
+]
+
+[[icon]]
+drawable = "rongta"
+label = "RONGTA"
+category = "Productivity"
+hue = 6
+sat = 85
+components = [
+  "ComponentInfo{com.rongta.pn81/com.rongta.pn81.RootActivity}",
+]
+
+[[icon]]
+drawable = "alarmy"
+label = "Alarmy"
+category = "Tools"
+hue = 345
+sat = 85
+components = [
+  "ComponentInfo{droom.sleepIfUCan/droom.sleepIfUCan.activity.MainActivity}",
+]
+
+[[icon]]
+drawable = "auricon"
+label = "Auricon"
+category = "Tools"
+hue = 175
+sat = 40
+components = [
+  "ComponentInfo{com.hsstudio.auricon/com.hsstudio.auricon.MainActivity}",
+]
+
+[[icon]]
+drawable = "bitwarden"
+label = "Bitwarden"
+category = "Tools"
+hue = 218
+sat = 85
+components = [
+  "ComponentInfo{com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity}",
+]
+
+[[icon]]
+drawable = "droid_ify"
+label = "Droid-ify"
+category = "Tools"
+hue = 145
+sat = 60
+components = [
+  "ComponentInfo{com.looker.droidify/com.looker.droidify.MainActivity}",
+]
+
+[[icon]]
+drawable = "ente_auth"
+label = "Ente Auth"
+category = "Tools"
+hue = 275
+sat = 70
+components = [
+  "ComponentInfo{io.ente.auth/io.ente.auth.IconDark}",
+]
+
+[[icon]]
+drawable = "github"
+label = "GitHub"
+category = "Tools"
+hue = 240
+sat = 10
+components = [
+  "ComponentInfo{com.github.android/com.github.android.main.MainActivity}",
+]
+
+[[icon]]
+drawable = "kde_connect"
+label = "KDE Connect"
+category = "Tools"
+hue = 202
+sat = 75
+components = [
+  "ComponentInfo{org.kde.kdeconnect_tp/org.kde.kdeconnect.ui.MainActivity}",
+]
+
+[[icon]]
+drawable = "lawnchair"
+label = "Lawnchair"
+category = "Tools"
+hue = 230
+sat = 55
+components = [
+  "ComponentInfo{app.lawnchair.nightly/app.lawnchair.LawnchairLauncher}",
+]
+
+[[icon]]
+drawable = "microg_re"
+label = "MicroG RE"
+category = "Tools"
+hue = 352
+sat = 85
+components = [
+  "ComponentInfo{app.revanced.android.gms/org.microg.gms.ui.SettingsActivityLauncher}",
+]
+
+[[icon]]
+drawable = "mix"
+label = "MiX"
+category = "Tools"
+hue = 210
+sat = 75
+components = [
+  "ComponentInfo{com.mixplorer.beta/com.mixplorer.activities.BrowseActivity}",
+]
+
+[[icon]]
+drawable = "morphe"
+label = "Morphe"
+category = "Tools"
+hue = 188
+sat = 70
+components = [
+  "ComponentInfo{app.morphe.manager/app.morphe.manager.MainActivity_Default}",
+]
+
+[[icon]]
+drawable = "mybell"
+label = "MyBell"
+category = "Tools"
+hue = 214
+sat = 90
+components = [
+  "ComponentInfo{ca.bell.selfserve.mybellmobile/ca.bell.selfserve.mybellmobile.ui.splash.view.SplashActivity}",
+]
+
+[[icon]]
+drawable = "obtainium"
+label = "Obtainium"
+category = "Tools"
+hue = 262
+sat = 65
+components = [
+  "ComponentInfo{dev.imranr.obtainium/dev.imranr.obtainium.MainActivity}",
+]
+
+[[icon]]
+drawable = "onyx_widgets"
+label = "ONYX Widgets"
+category = "Tools"
+hue = 14
+sat = 85
+components = [
+  "ComponentInfo{onyx.at.eduardo.widgets/onyx.at.eduardo.widgets.MainActivity}",
+]
+
+[[icon]]
+drawable = "openvpn_for_android"
+label = "OpenVPN for Android"
+category = "Tools"
+hue = 28
+sat = 90
+components = [
+  "ComponentInfo{de.blinkt.openvpn/de.blinkt.openvpn.activities.MainActivity}",
+]
+
+[[icon]]
+drawable = "osmand"
+label = "OsmAnd+"
+category = "Tools"
+hue = 41
+sat = 90
+components = [
+  "ComponentInfo{net.osmand.plus/net.osmand.plus.activities.MapActivity}",
+]
+
+[[icon]]
+drawable = "pixsoft"
+label = "Pixsoft"
+category = "Tools"
+hue = 300
+sat = 50
+components = [
+  "ComponentInfo{dev.pixsoft.icons/dev.pixsoft.icons.activities.MainActivity}",
+]
+
+[[icon]]
+drawable = "privacify"
+label = "Privacify"
+category = "Tools"
+hue = 165
+sat = 30
+components = [
+  "ComponentInfo{dev.robin.privacify/dev.robin.privacify.AppIconIncognito}",
+]
+
+[[icon]]
+drawable = "selfprivacy"
+label = "SelfPrivacy"
+category = "Tools"
+hue = 54
+sat = 95
+components = [
+  "ComponentInfo{pro.kherel.selfprivacy/org.selfprivacy.app.MainActivity}",
+]
+
+[[icon]]
+drawable = "send_files_to_tv"
+label = "Send Files To TV"
+category = "Tools"
+hue = 184
+sat = 80
+components = [
+  "ComponentInfo{com.yablio.sendfilestotv/com.yablio.sendfilestotv.ui.MainActivity}",
+]
+
+[[icon]]
+drawable = "shizuku"
+label = "Shizuku"
+category = "Tools"
+hue = 234
+sat = 55
+components = [
+  "ComponentInfo{moe.shizuku.privileged.api/moe.shizuku.manager.MainActivity}",
+]
+
+[[icon]]
+drawable = "sound_meter"
+label = "Sound Meter"
+category = "Tools"
+hue = 4
+sat = 70
+components = [
+  "ComponentInfo{com.ktwapps.soundmeter/com.ktwapps.soundmeter.MainActivity}",
+]
+
+[[icon]]
+drawable = "tailscale"
+label = "Tailscale"
+category = "Tools"
+hue = 220
+sat = 8
+components = [
+  "ComponentInfo{com.tailscale.ipn/com.tailscale.ipn.MainActivity}",
+]
+
+[[icon]]
+drawable = "termux"
+label = "Termux"
+category = "Tools"
+hue = 0
+sat = 0
+components = [
+  "ComponentInfo{com.termux/com.termux.app.TermuxActivity}",
+]
+
+[[icon]]
+drawable = "thorium"
+label = "Thorium"
+category = "Tools"
+hue = 222
+sat = 70
+components = [
+  "ComponentInfo{org.chromium.thorium/com.google.android.apps.chrome.Main}",
+]
+
+[[icon]]
+drawable = "transit"
+label = "Transit"
+category = "Tools"
+hue = 132
+sat = 75
+components = [
+  "ComponentInfo{com.thetransitapp.droid/com.thetransitapp.droid.shared.activity.SplashActivity}",
+]
+
+[[icon]]
+drawable = "wg_tunnel"
+label = "WG Tunnel"
+category = "Tools"
+hue = 200
+sat = 12
+components = [
+  "ComponentInfo{com.zaneschepke.wireguardautotunnel/com.zaneschepke.wireguardautotunnel.MainActivity}",
+]
+
+[[icon]]
+drawable = "arenti"
+label = "Arenti"
+category = "Home"
+hue = 40
+sat = 85
+components = [
+  "ComponentInfo{com.arenti.smartlife/com.ppstrong.weeye.SplashActivity}",
+]
+
+[[icon]]
+drawable = "globe_suite"
+label = "Globe Suite"
+category = "Home"
+hue = 358
+sat = 85
+components = [
+  "ComponentInfo{com.globe.electric/com.smart.ThingSplashActivity}",
+]
+
+[[icon]]
+drawable = "home_assistant"
+label = "Home Assistant"
+category = "Home"
+hue = 197
+sat = 90
+components = [
+  "ComponentInfo{io.homeassistant.companion.android.minimal/io.homeassistant.companion.android.launch.LaunchActivity}",
+]
+
+[[icon]]
+drawable = "wi_fi"
+label = "Wi-Fi"
+category = "Home"
+hue = 214
+sat = 85
+components = [
+  "ComponentInfo{com.plumewifi.plume.iguana/com.plume.residential.ui.main.MainActivity}",
+]
+
+[[icon]]
+drawable = "xthings_home"
+label = "Xthings Home"
+category = "Home"
+hue = 225
+sat = 50
+components = [
+  "ComponentInfo{com.utec.utec/com.utec.utec.ui.user.kt.login.LoginHomeAct}",
 ]
