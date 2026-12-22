@@ -28,7 +28,7 @@ android/app/src/main/res/ icons (drawable-nodpi), appfilter.xml + drawable.xml (
 build/contact-sheet.html  preview of every icon at full size and phone size
         │
         ▼  ./gradlew :app:assembleRelease
-android/app/build/outputs/apk/release/android-1-release.apk
+android/app/build/outputs/apk/release/android-<versionCode>-release.apk
 ```
 
 Every icon is drawn from one style definition (`generator/style.py`). Change a number there, rebuild, and the whole pack updates.
