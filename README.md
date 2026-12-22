@@ -62,6 +62,8 @@ The signed APK lands in `android/app/build/outputs/apk/release/`.
 
 ## Adding an app
 
+The full step-by-step for contributors, with a pull-request checklist, is in [`CONTRIBUTING.md`](CONTRIBUTING.md). In short:
+
 1. Draw its symbol (guide, sections 2–3) and save it as `icons/symbols/<name>.svg`. Alternatively, save a finished 192 × 192 PNG as `icons/manual/<name>.png`.
 2. Add an `[[icon]]` entry to `icons/icons.toml` (guide, section 4).
 3. Run the build commands above, check `build/contact-sheet.html`, and install the new APK over the old one.

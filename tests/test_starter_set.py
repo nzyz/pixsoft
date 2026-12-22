@@ -21,9 +21,12 @@ def guide_rows():
     return {(d, int(h), int(s)) for d, h, s in ROW.findall(section)}
 
 
-def test_catalog_has_45_entries_matching_guide():
-    assert len(CATALOG) == 45
-    assert {(e.drawable, e.hue, e.sat) for e in CATALOG} == guide_rows()
+def test_starter_set_matches_guide():
+    """The guide documents the 45 starter icons; each is in the catalog with the same color.
+    Icons added later (CONTRIBUTING.md) don't need a guide row."""
+    rows = guide_rows()
+    assert len(rows) == 45
+    assert rows <= {(e.drawable, e.hue, e.sat) for e in CATALOG}
 
 
 def test_every_entry_is_mapped():
