@@ -121,6 +121,12 @@ components = ["ComponentInfo{org.mozilla.firefox/org.mozilla.firefox.App}"]
 - [ ] The file name matches `drawable` and follows the naming rules (guide §5).
 - [ ] `pytest` passes and `generator build` ran without errors.
 
+## License of your contribution
+
+By opening a pull request you agree that your contribution is licensed like the rest of
+Pixsoft: icon artwork under [CC BY-SA 4.0](LICENSE-ICONS), code under the
+[Apache License 2.0](LICENSE). Only contribute work you made yourself.
+
 ## Never commit
 
 - Signing keys or passwords: `*.jks`, `*.keystore`, `keystore.properties`. `.gitignore`

@@ -92,7 +92,23 @@ These setting names come from Lawnchair's source (`15-dev` branch, checked 2026-
 5. **Themed icons:** under **Icon style**, set themed icons to **Off**. Pixsoft has no single-color "themed" variants yet, and themed mode would override the colors.
 6. **Check apps without a Pixsoft icon:** find an app the pack doesn't cover. Pixsoft's `iconback` setting places the app's own icon, at 64% size, on a neutral gray squircle. Not every launcher honors this. If Lawnchair shows the app's normal icon instead, that's expected; request the app instead.
 
-## Credits and licenses
+## License
+
+Pixsoft uses two licenses: one for the code, one for the artwork.
+
+| What | License | Files |
+|---|---|---|
+| **Icon artwork** | [CC BY-SA 4.0](LICENSE-ICONS) | `icons/symbols/`, `icons/manual/`, `templates/`, the rendered icons in `android/app/src/main/res/drawable-nodpi/` and `mipmap-*/`, and the images in `docs/brand/`, `docs/mockups/` and `docs/guide-assets/` |
+| **Code and everything else** | [Apache License 2.0](LICENSE) | the generator, tests, Android project, build files and documentation |
+| **Fredoka font** | SIL Open Font License 1.1 | `docs/brand/fonts/` (see `OFL.txt` there) |
+
+- **Using the icons:** you may copy, change and share them, also commercially, if you credit "Pixsoft by nzyz" with a link to this repository, and share changed icons under CC BY-SA 4.0 too.
+- **Brands:** the licenses cover Pixsoft's drawings only. App names and brand marks belong to their owners and are not licensed here.
+- **Contributions** are accepted under the same licenses (see [`CONTRIBUTING.md`](CONTRIBUTING.md)).
+
+Copyright 2026 nzyz and Pixsoft contributors.
+
+## Credits
 
 - The `android/` project is based on [zixpo/candybar-sample](https://github.com/zixpo/candybar-sample) (commit `3bf109c`), Apache License 2.0, Copyright (c) 2014-2016 Dani Mahardhika. CandyBar library 3.23.0.
 - The component names in `icons/icons.toml` were collected from the public `appfilter.xml` files of [Arcticons](https://github.com/Arcticons-Team/Arcticons) and [Lawnicons](https://github.com/LawnchairLauncher/lawnicons). All icon artwork in this repository is drawn from scratch for Pixsoft.
