@@ -295,7 +295,9 @@
         If you don't want to show social link, just set about_social_links to empty
         ex: <string-array name="about_social_links"></string-array>
         -->
-    <string-array name="about_social_links"></string-array>
+    <string-array name="about_social_links">
+        <item>https://github.com/nzyz/pixsoft</item>
+    </string-array>
 
     <!-- Contributors dialog
         If you want to show contributors dialog unable this, if not then disable this.
@@ -335,7 +337,7 @@
     <bool name="show_intro">true</bool>
 
     <!-- Enable/disable in-app review -->
-    <bool name="enable_in_app_review">true</bool>
+    <bool name="enable_in_app_review">false</bool>
     <!-- After how many seconds the dashboard should count that the user visited the app.
         By default it is set to 30 seconds. If the user opens the app and stays for 30 seconds,
         it would be counted as a visit -->

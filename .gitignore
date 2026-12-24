@@ -8,5 +8,8 @@ android/**/build/
 android/build/
 android/local.properties
 android/keystore.properties
+keystore.properties
 *.jks
 *.keystore
+*.apk
+*-mapping.txt
